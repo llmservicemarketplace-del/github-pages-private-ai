@@ -245,7 +245,130 @@ STATES = {
  related=[("/disaster-recovery/hail-damage-roof.html","Hail damage to your roof","What to document before you file"),("/research/appraisal.html","Appraisal and umpire","Resolving a dispute over the amount"),("/research/bad-faith.html","Bad faith and claim handling","When handling crosses the line")],
  sources=[("36 O.S. 1250.6","https://law.justia.com/codes/oklahoma/title-36/section-36-1250-6/"),("36 O.S. 1250.7","https://law.justia.com/codes/oklahoma/title-36/section-36-1250-7/"),("36 O.S. 3617","https://law.justia.com/codes/oklahoma/title-36/section-36-3617/"),("36 O.S. 6216.2 (public adjuster contracts)","https://law.justia.com/codes/oklahoma/2022/title-36/section-36-6216-2/"),("36 O.S. 6218 (catastrophes)","https://law.justia.com/codes/oklahoma/title-36/section-36-6218/"),("OID Bulletin 2025 law changes","https://www.oid.ok.gov/wp-content/uploads/2025/10/2025-10-16-25-1046-BUL-Formatted-Bulletin-PC-Changes.pdf")],
 ),
+"colorado": dict(
+ name="Colorado", abbr="CO", published="2026-12-01",
+ title="Colorado Insurance Claim Help: 60-Day Rule, Double Damages, Hail Claims",
+ desc="Free Colorado insurance claim help: the 60-day decision rule, two times the covered benefit for unreasonable delay, homeowner suit-deadline protection, public adjuster rules and where to complain.",
+ h1="Insurance claim help in Colorado",
+ lead="Colorado gives policyholders one of the strongest remedies in the country: when an insurer unreasonably delays or denies a covered benefit, it can owe two times that benefit plus your attorney's fees. Hail and wildfire claims make these rules matter every year.",
+ short="A Colorado insurer must <strong>decide and pay within 60 days</strong> of a valid and complete claim unless there is a reasonable dispute (3 CCR 702-5-1-14). If it <strong>unreasonably delays or denies</strong> a covered benefit, you can sue for <strong>two times the covered benefit plus attorney's fees</strong> (C.R.S. 10-3-1115, -1116). A homeowner's policy <strong>cannot shorten</strong> the time to sue below the statute of limitations (C.R.S. 10-4-110.8(12)).",
+ agency="Colorado Division of Insurance", phone="(303) 894-7490",
+ complaint_url="https://doi.colorado.gov/for-consumers/file-a-complaint",
+ deadlines=[
+  ("Decide and pay","Within 60 days after receiving a valid and complete claim, unless there is a reasonable dispute and you have complied with the policy. Late payment can bring regulatory penalties.","3 CCR 702-5-1-14"),
+  ("Send you a copy of your policy","A complete copy within 3 business days after you ask (homeowner's policies).","C.R.S. 10-4-110.8"),
+  ("Answer your communications","Reasonably promptly. Colorado's unfair claim practices law sets no fixed day count for this step.","C.R.S. 10-3-1104(1)(h)"),
+  ("Your depreciation deadline (total loss)","After a total loss of an owner-occupied home, you have at least 365 days after additional living expense coverage runs out to replace property and collect withheld depreciation.","C.R.S. 10-4-110.8(11)"),
+  ("Your suit deadline","A homeowner's policy may not require suit sooner than the statute of limitations allows; contract claims generally have 3 years.","C.R.S. 10-4-110.8(12)"),
+ ],
+ badfaith="""<p>Colorado has two routes. The statutory claim under <strong>C.R.S. 10-3-1115 and -1116</strong> applies when an insurer delays or denies a covered benefit <strong>without a reasonable basis</strong>. You do not have to prove the insurer acted willfully, and the remedy is <strong>two times the covered benefit plus reasonable attorney's fees and costs</strong>. Courts have held that this award comes on top of the benefit itself, even if the insurer eventually paid it.</p>
+<p>Colorado also recognizes a common-law <strong>bad-faith tort</strong>, which generally requires showing the insurer acted unreasonably and knew or recklessly disregarded that its conduct was unreasonable. Both depend on coverage: an insurer cannot unreasonably delay a benefit the policy does not cover.</p>""",
+ suit="""<p>The Homeowner's Insurance Reform Act of 2013 added <strong>C.R.S. 10-4-110.8(12)</strong>: a homeowner's policy may not require you to sue within a period shorter than the statute of limitations. Breach-of-contract claims generally carry <strong>three years</strong>. That protection applies to homeowners; courts have declined to extend it to commercial-style policies such as some association policies. The statutory unreasonable-delay claim has its own clock, generally two years, so do not let a slow claim run past it.</p>""",
+ pa="""<p>Colorado public adjusters must be licensed under C.R.S. 10-2-417. You may <strong>rescind the contract within 72 hours</strong> of signing, in writing (3 CCR 702-1-2-19). After a <strong>catastrophic disaster</strong>, the fee may not exceed <strong>10%</strong> of the settlement or proceeds (C.R.S. 10-2-417(4)); we did not find a percentage cap for ordinary claims, so compare fees before signing.</p>""",
+ extra=[("Can I cancel a roofing contract in Colorado if my claim is denied?","Yes. Colorado law lets a property owner rescind a roofing contract to be paid from insurance proceeds within 72 hours after receiving written notice that the claim was denied in whole or in part (C.R.S. 6-22-104).")],
+ related=[("/disaster-recovery/hail-damage-roof.html","Hail damage to your roof","What to document before you file"),("/research/recoverable-depreciation.html","Recoverable depreciation","Getting back what the insurer held back"),("/research/bad-faith.html","Bad faith and claim handling","When handling crosses the line")],
+ sources=[("C.R.S. 10-3-1116","https://law.justia.com/codes/colorado/2021/title-10/article-3/part-11/section-10-3-1116"),("C.R.S. 10-4-110.8","https://law.justia.com/codes/colorado/2017/title-10/property-and-casualty-insurance/article-4/part-1/section-10-4-110.8"),("C.R.S. 10-2-417 (public adjusters)","https://colorado.public.law/statutes/crs_10-2-417"),("3 CCR 702-1-2-19 (public adjuster contracts)","https://www.law.cornell.edu/regulations/colorado/Article-3-CCR-702-1-2-19-5"),("C.R.S. 6-22-104 (roofing contracts)","https://codes.findlaw.com/co/title-6-consumer-and-commercial-affairs/co-rev-st-sect-6-22-104/")],
+),
+"kansas": dict(
+ name="Kansas", abbr="KS", published="2026-12-01",
+ title="Kansas Insurance Claim Help: Deadlines, Attorney's Fees, Complaints",
+ desc="Free Kansas insurance claim help: the 10-working-day and 15-day claim rules, attorney's fees under K.S.A. 40-256 and 40-908, why Kansas has no first-party bad-faith tort, and where to complain.",
+ h1="Insurance claim help in Kansas",
+ lead="Kansas does not let homeowners sue their own insurer for the tort of bad faith. Instead, it shifts attorney's fees to the insurer in the right cases, which makes keeping a clean record of what you asked for, and when, especially important.",
+ short="A Kansas insurer must <strong>acknowledge a claim within 10 working days</strong> and tell you whether it accepts or denies the claim <strong>within 15 days</strong> after proof of loss (K.A.R. 40-1-34). Kansas does <strong>not recognize a first-party bad-faith tort</strong>, but a court must award <strong>attorney's fees</strong> when the insurer refused to pay without just cause (K.S.A. 40-256), and K.S.A. 40-908 allows fees on fire, tornado, lightning and hail claims. Kansas public adjusters may work <strong>only on commercial policies</strong>.",
+ agency="Kansas Insurance Department", phone="(800) 432-2484",
+ complaint_url="https://www.insurance.kansas.gov/consumers/file-a-complaint",
+ deadlines=[
+  ("Acknowledge your claim","Within 10 working days of notice, unless it pays within that time.","K.A.R. 40-1-34, sec. 6(a)"),
+  ("Answer your communications","Within 10 working days when your communication reasonably calls for a reply.","K.A.R. 40-1-34, sec. 6(c)"),
+  ("Accept or deny","Within 15 days after receiving properly executed proof of loss, or explain why it needs more time.","K.A.R. 40-1-34"),
+  ("Your suit deadline","5 years for written contracts, but Kansas courts may enforce a shorter, reasonable policy deadline. Read your policy.","K.S.A. 60-511"),
+ ],
+ badfaith="""<p>Kansas is one of the few states that does <strong>not</strong> let an insured sue its own insurer for the tort of bad faith; the Kansas Supreme Court reasoned in <em>Spencer v. Aetna</em> (1980) that statutory remedies are enough. Kansas does recognize bad faith in third-party liability claims.</p>
+<p>The main statutory remedy is <strong>K.S.A. 40-256</strong>: when you win a judgment and the insurer refused to pay the full loss <strong>without just cause or excuse</strong>, the court must award a reasonable attorney's fee. A good-faith legal or factual dispute usually defeats that. For policies insuring property against <strong>fire, tornado, lightning or hail</strong>, <strong>K.S.A. 40-908</strong> can allow fees when you prevail, without the just-cause showing.</p>""",
+ suit="""<p>Kansas gives <strong>five years</strong> for an action on a written contract (K.S.A. 60-511). Kansas courts have allowed parties to agree to a shorter time to sue as long as it does not violate public policy, so a policy's "suit within two years" clause may be enforced. Find the "Legal Action Against Us" or "Suit Against Us" condition in your policy and count from the date it names.</p>""",
+ pa="""<p>Kansas licenses public adjusters under the Public Adjusters Licensing Act (K.S.A. 40-5501 et seq.), but the Kansas Insurance Department says a public adjuster may work <strong>only on a first-party claim under a commercial lines policy</strong>. For a homeowner's claim, your options are to handle it yourself, hire a Kansas attorney, or get independent repair estimates to support your numbers.</p>""",
+ extra=[("Can I hire a public adjuster for my Kansas home claim?","No. Kansas public adjusters may only handle first-party claims under commercial lines policies. A Kansas attorney can represent you, and a contractor's written estimate can support your claim amount.")],
+ related=[("/disaster-recovery/hail-damage-roof.html","Hail damage to your roof","What to document before you file"),("/research/appraisal.html","Appraisal and umpire","Resolving a dispute over the amount"),("/research/public-adjuster-vs-attorney.html","Public adjuster vs. attorney","Why Kansas homeowners need a lawyer")],
+ sources=[("K.A.R. 40-1-34 (compilation)","https://insurance.ks.gov/documents/department/regulations-adopted/article-1/40-1-34-attachment1.pdf"),("K.S.A. 40-256","https://law.justia.com/codes/kansas/2021/chapter-40/article-2/section-40-256/"),("K.S.A. 60-511","https://ksrevisor.gov/statutes/chapters/ch60/060_005_0011.html"),("Kansas Insurance Department: public adjusters","https://www.insurance.kansas.gov/licensing/public-adjusters")],
+),
+"missouri": dict(
+ name="Missouri", abbr="MO", published="2026-12-01",
+ title="Missouri Insurance Claim Help: Vexatious Refusal, 15-Day Rule, Complaints",
+ desc="Free Missouri insurance claim help: the 10- and 15-working-day claim rules, the vexatious refusal penalty and attorney's fees, why policies cannot shorten your time to sue, and where to complain.",
+ h1="Insurance claim help in Missouri",
+ lead="Missouri's main weapon for policyholders is the vexatious refusal statute: a penalty plus attorney's fees when an insurer refuses to pay without reasonable cause. Missouri also voids any policy clause that shortens your time to sue.",
+ short="A Missouri insurer must <strong>acknowledge a claim within 10 working days</strong> and <strong>accept or deny within 15 working days</strong> after proof of loss, with written updates every 45 days if it needs more time (20 CSR 100-1.030, -1.050). Refusing to pay <strong>without reasonable cause or excuse</strong> can add a penalty of <strong>20% of the first $1,500 and 10% of the rest</strong>, plus attorney's fees (RSMo 375.420). Any policy clause that limits the time to sue is <strong>void</strong> (RSMo 431.030).",
+ agency="Missouri Department of Commerce and Insurance", phone="(573) 751-4126",
+ complaint_url="https://dci.mo.gov/consumer-complaints",
+ deadlines=[
+  ("Acknowledge your claim","Within 10 working days of notice, unless it pays within that time.","20 CSR 100-1.030(1)"),
+  ("Answer your communications","Within 10 working days when your communication reasonably suggests a reply is expected.","20 CSR 100-1.030"),
+  ("Send claim forms","Within 15 days of your request.","20 CSR 100-1.030(3)"),
+  ("Accept or deny","Within 15 working days after receiving properly executed proof of loss; a denial must be in writing and cite the policy provisions relied on.","20 CSR 100-1.050"),
+  ("Status updates","If the investigation is not finished, a written notice explaining why, and again every 45 days.","20 CSR 100-1.050"),
+  ("Your suit deadline","Any policy clause limiting the time to sue is void; claims on a written promise to pay money generally have 10 years.","RSMo 431.030; 516.110"),
+ ],
+ badfaith="""<p>Missouri policyholders usually rely on the <strong>vexatious refusal</strong> statutes, RSMo 375.296 and 375.420. If the insurer refused to pay a covered loss <strong>without reasonable cause or excuse</strong>, the court or jury may add damages of up to <strong>20% of the first $1,500</strong> of the loss and <strong>10% of the amount above $1,500</strong>, plus a <strong>reasonable attorney's fee</strong>. Courts have pointed to things like denying a claim without explanation and inadequate investigation; a genuine open question of fact or law can defeat the penalty.</p>
+<p>Missouri generally does not recognize a separate bad-faith tort for an insurer's refusal to pay its own insured's claim, so the vexatious refusal statute is the main extra-contractual remedy. County and farmers' mutual insurers organized under Chapter 380 are exempt from it.</p>""",
+ suit="""<p>Missouri is unusually protective here. <strong>RSMo 431.030</strong> makes void any contract term that directly or indirectly limits the time to sue, and courts apply it to insurance policies. Actions on a written promise to pay money generally have <strong>ten years</strong> under RSMo 516.110. A "suit within one year" clause in your policy does not bind you, though waiting that long would weaken almost any claim.</p>""",
+ pa="""<p>Missouri public adjusters must be licensed under Chapter 325, and their contracts must disclose your right to <strong>cancel within three days</strong> of signing (20 CSR 700-2.300). We did not find a general percentage cap on fees in current Missouri law, so compare fees and read the contract before signing.</p>""",
+ extra=[("How much is the Missouri vexatious refusal penalty?","Up to 20% of the first $1,500 of the loss and 10% of the loss above $1,500, plus a reasonable attorney's fee, when the insurer refused to pay without reasonable cause or excuse (RSMo 375.420).")],
+ related=[("/research/bad-faith.html","Bad faith and claim handling","When handling crosses the line"),("/research/sworn-proof-of-loss.html","Sworn proof of loss","Starting Missouri's 15-working-day clock"),("/disaster-recovery/hail-damage-roof.html","Hail damage to your roof","What to document before you file")],
+ sources=[("RSMo 375.420","https://revisor.mo.gov/main/OneSection.aspx?section=375.420"),("RSMo 431.030","https://revisor.mo.gov/main/OneSection.aspx?section=431.030"),("RSMo 516.110","https://www.revisor.mo.gov/main/OneSection.aspx?section=516.110"),("20 CSR 100-1 (claims practices)","https://sos.mo.gov/adrules/csr/current/20csr/20c100-1.pdf")],
+),
+"tennessee": dict(
+ name="Tennessee", abbr="TN", published="2026-12-01",
+ title="Tennessee Insurance Claim Help: 60-Day Demand, 25% Penalty, Suit Deadlines",
+ desc="Free Tennessee insurance claim help: the 30- and 60-day claim rules, the 25% bad-faith penalty after a formal demand, how policy suit deadlines are counted, public adjuster fee limits and complaints.",
+ h1="Insurance claim help in Tennessee",
+ lead="Tennessee's bad-faith remedy is statutory and procedural: a formal demand, a 60-day wait, and then a penalty of up to 25%. Tennessee also enforces short suit deadlines in policies, so the calendar matters as much as the merits.",
+ short="A Tennessee insurer must <strong>acknowledge a claim within 30 days</strong> and <strong>accept or deny within 60 days</strong> of proof of loss, then <strong>pay within 30 days</strong> after affirming liability (Tenn. Comp. R. & Regs. 0780-01-05). If it refuses to pay <strong>within 60 days after a formal demand</strong> and the refusal was not in good faith, it can owe up to <strong>25%</strong> more (Tenn. Code 56-7-105). Tennessee <strong>enforces</strong> a policy's shorter suit deadline.",
+ agency="Tennessee Department of Commerce and Insurance", phone="(800) 342-4029",
+ complaint_url="https://www.tn.gov/commerce/insurance/consumer-resources/file-a-complaint.html",
+ deadlines=[
+  ("Acknowledge your claim","Within 30 days of notice, unless it pays within that time.","Tenn. Comp. R. & Regs. 0780-01-05-.07"),
+  ("Answer your communications","Within 30 days when your communication reasonably suggests a reply is expected.","Tenn. Comp. R. & Regs. 0780-01-05-.07"),
+  ("Accept or deny","Within 60 days after receiving proof of loss, or explain within that time why it needs more; then a status letter every 60 days.","Tenn. Comp. R. & Regs. 0780-01-05-.08"),
+  ("Pay","Within 30 days after affirming liability, if the amount is determined and not in dispute.","Tenn. Comp. R. & Regs. 0780-01-05-.08"),
+  ("Bad-faith demand window","Wait 60 days after a formal demand before suing for the penalty, unless the insurer refuses sooner.","Tenn. Code 56-7-105"),
+  ("Your suit deadline","Whatever the policy says (often one year), counted from when the policy's settlement period ends or from an earlier denial.","Policy; Tennessee case law"),
+ ],
+ badfaith="""<p>Tennessee does <strong>not</strong> recognize a common-law bad-faith tort between an insurer and its own insured. The remedy is <strong>Tenn. Code 56-7-105</strong>, which adds up to <strong>25%</strong> of the loss when the insurer refuses in bad faith to pay. Courts require that (1) the policy became due and payable, (2) you made a <strong>formal demand</strong> for payment, (3) you <strong>waited 60 days</strong> after the demand before suing (unless the insurer refused earlier), and (4) the refusal was not in good faith. Courts demand strict compliance with the demand step.</p>""",
+ suit="""<p>Tennessee courts have long held that a <strong>policy's suit deadline is valid and enforceable</strong>, and many policies say one year. The clock usually does not start on the date of loss: when the policy gives the insurer a settlement period (often 60 days after proof of loss) during which you cannot sue, the deadline starts when that period ends, or earlier if the insurer denies the claim first. A Tennessee court summarized one policy as giving <strong>one year plus sixty days</strong>. Get your proof of loss in on time and calendar both dates.</p>""",
+ pa="""<p>Tennessee public adjusters must be licensed under the Public Adjuster Licensing Act. If you sign <strong>before</strong> the insurer makes a settlement offer, the fee may not exceed <strong>15%</strong> of the settlement; a lower limit applies to contracts signed after an offer (Tenn. Code 56-6-913). You can <strong>rescind within three business days</strong> of signing (Tenn. Code 56-6-914).</p>""",
+ extra=[("What is a formal demand under Tennessee's bad-faith statute?","A clear written demand for payment of the amount owed under the policy. After it, you must wait 60 days before suing for the 25% penalty unless the insurer refuses sooner. Courts read the requirement strictly, so keep proof of the date it was received.")],
+ related=[("/research/bad-faith.html","Bad faith and claim handling","When handling crosses the line"),("/research/sworn-proof-of-loss.html","Sworn proof of loss","The document that starts the clocks"),("/research/lawsuit-deadline.html","Insurance lawsuit deadlines","How policy deadlines are counted")],
+ sources=[("Tenn. Code 56-7-105","https://law.justia.com/codes/tennessee/2010/title-56/chapter-7/part-1/56-7-105"),("Tenn. Comp. R. & Regs. 0780-01-05-.08","https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-0780-01-05-.08"),("Tenn. Code 56-6-913 (public adjuster fees)","https://law.justia.com/codes/tennessee/2010/title-56/chapter-6/part-9/56-6-913"),("Meyers v. Farmers Aid Ass'n (Tenn. Ct. App. 2014)","https://law.justia.com/cases/tennessee/court-of-appeals/2014/e2013-02585-coa-r9-cv.html")],
+),
+"arkansas": dict(
+ name="Arkansas", abbr="AR", published="2026-12-01",
+ title="Arkansas Insurance Claim Help: 12% Penalty, 5-Year Suit Rule, Complaints",
+ desc="Free Arkansas insurance claim help: Rule 43 claim deadlines, the 12% penalty and attorney's fees under Ark. Code 23-79-208, the 5-year suit rule, the bad-faith standard, and why public adjusters cannot operate.",
+ h1="Insurance claim help in Arkansas",
+ lead="Arkansas pairs a strong penalty statute with a policyholder-friendly suit deadline. An insurer that does not pay on time after demand can owe 12% plus attorney's fees, and a property policy cannot cut your five years to sue.",
+ short="An Arkansas insurer must <strong>acknowledge a claim within 15 working days</strong>, send proof-of-loss forms <strong>within 20 days</strong>, and <strong>accept or deny within 15 working days</strong> after proof of loss (Rule 43). If it fails to pay within the policy's time after demand, it owes the loss plus <strong>12% and attorney's fees</strong>, if your recovery is within 20% of what you demanded (Ark. Code 23-79-208). A property policy <strong>cannot shorten</strong> the <strong>five-year</strong> suit period (Ark. Code 23-79-202). Public adjusters <strong>cannot operate</strong> in Arkansas.",
+ agency="Arkansas Insurance Department", phone="(800) 852-5494",
+ complaint_url="https://www.insurance.arkansas.gov/consumer-services/consumer-services/",
+ deadlines=[
+  ("Acknowledge your claim","Within 15 working days of notice, unless it pays within that time.","Ark. Ins. Rule 43, sec. 7(a)"),
+  ("Send proof-of-loss forms","Within 20 calendar days after the loss is reported, or it waives the proof-of-loss requirement.","Ark. Code 23-79-126; Rule 43"),
+  ("Answer your communications","Within 15 working days when your communication reasonably calls for a reply.","Ark. Ins. Rule 43, sec. 7(c)"),
+  ("Finish investigating","Within 45 days after notice of the claim unless not reasonably possible; then written updates every 45 days.","Ark. Ins. Rule 43, secs. 8-9"),
+  ("Accept or deny","Within 15 working days after receiving properly executed proof of loss.","Ark. Ins. Rule 43, sec. 9(a)"),
+  ("Your suit deadline","5 years on a property policy; any policy clause requiring suit sooner is void.","Ark. Code 23-79-202; 16-56-111"),
+ ],
+ badfaith="""<p>Arkansas's most-used remedy is <strong>Ark. Code 23-79-208</strong>: when an insurer fails to pay a covered loss within the time the policy specifies <strong>after demand</strong>, it owes the loss plus <strong>12%</strong> and <strong>reasonable attorney's fees</strong>. The insurer's good faith in contesting coverage is not a defense. The catch: your recovery must be <strong>within 20% of the amount you demanded</strong>, so an inflated demand can cost you the penalty.</p>
+<p>Arkansas also recognizes a first-party <strong>bad-faith tort</strong>, but the bar is high. Under <em>Aetna v. Broadway Arms</em> (1983), you must show <strong>affirmative misconduct</strong> that was dishonest, malicious or oppressive, without a good-faith defense, in an attempt to avoid paying. A mistaken or slow denial alone is not enough.</p>""",
+ suit="""<p><strong>Ark. Code 23-79-202</strong> lets you sue on a property insurance claim at any time within the period for actions on written promises, which is <strong>five years</strong> (Ark. Code 16-56-111), and voids any policy provision requiring suit sooner. A "suit within one year" clause does not bind you on a property policy, but the 12% penalty and your evidence both favor acting well before that.</p>""",
+ pa="""<p>Arkansas has <strong>no license for public adjusters</strong>, and state law says no one may adjust claims without a license, so public adjusters <strong>cannot legally operate</strong> in Arkansas. A 2011 bill to license them did not pass. Your options are to handle the claim yourself, hire an Arkansas attorney, or get independent repair estimates to support your numbers.</p>""",
+ extra=[("How does the Arkansas 12% penalty work?","If the insurer fails to pay a covered loss within the time in the policy after you demand payment, it owes 12% of the loss plus reasonable attorney's fees, as long as what you recover is within 20% of what you demanded (Ark. Code 23-79-208).")],
+ related=[("/research/bad-faith.html","Bad faith and claim handling","When handling crosses the line"),("/research/underpaid-claim.html","Underpaid claim","Building a demand that holds up"),("/research/public-adjuster-vs-attorney.html","Public adjuster vs. attorney","Why Arkansas is different")],
+ sources=[("Ark. Code 23-79-208","https://law.justia.com/codes/arkansas/2012/title-23/subtitle-3/chapter-79/subchapter-2/section-23-79-208/"),("Ark. Code 23-79-202","https://law.justia.com/codes/arkansas/2020/title-23/subtitle-3/chapter-79/subchapter-2/section-23-79-202/"),("Arkansas Insurance Rule 43","https://www.law.cornell.edu/regulations/arkansas/054-00-00-Ark-Code-R-008"),("Aetna v. Broadway Arms (1983)","https://case-law.vlex.com/vid/aetna-cas-and-sur-887776492")],
+),
 }
+
+NO_PA = {'alabama':'an Alabama attorney','arkansas':'an Arkansas attorney','kansas':'a Kansas attorney'}
 
 CSS = open(os.path.join(os.path.dirname(__file__), "style.css")).read() if os.path.exists(os.path.join(os.path.dirname(__file__), "style.css")) else ""
 
@@ -383,7 +506,7 @@ footer{{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 44px;fon
 <div class="cta"><strong>Need a real person?</strong>
 <p>Get a written repair estimate from a former licensed general contractor with 12+ years in construction and renovation. Flat fee, quoted up front. The estimate is yours to submit to your insurer.</p>
 <a class="btn" href="sms:+17273367430?body=Repair%20estimate%20request" data-funnel-step="estimate-request" data-product="estimate" data-channel="text">Text 727-336-7430</a> &nbsp; <a class="btn" href="mailto:support@yprivateai.com?subject=Repair%20estimate%20request" data-funnel-step="estimate-request" data-product="estimate" data-channel="email">Email us</a>
-<p style="font-size:13px;color:var(--dim);margin:14px 0 0">We don't adjust or negotiate claims. For negotiation help, contact {'an Alabama attorney' if slug=='alabama' else 'a licensed public adjuster or attorney in your state'}.</p></div>
+<p style="font-size:13px;color:var(--dim);margin:14px 0 0">We don't adjust or negotiate claims. For negotiation help, contact {NO_PA.get(slug,'a licensed public adjuster or attorney in your state')}.</p></div>
 
 <h2>Sources</h2>
 <ul>
