@@ -4,7 +4,7 @@ Usage: python state_claim_hubs.py <repo_root>
 import html, json, sys, os, re
 from datetime import date
 
-TODAY = "2026-11-30"
+TODAY = "2026-12-01"
 BASE = "https://yprivateai.com"
 E = html.escape
 
@@ -127,6 +127,124 @@ STATES = {
  related=[("/research/louisiana-appraisal.html","Louisiana appraisal clock","The 20/15/30-day clause the policy must contain"),("/research/louisiana-overhead-and-profit.html","Louisiana overhead and profit","When contractor O&amp;P is owed"),("/research/hurricane-named-storm-deductible.html","Hurricane deductible","How a percentage deductible is applied")],
  sources=[("La. R.S. 22:1892 (2025)","https://law.justia.com/codes/louisiana/revised-statutes/title-22/rs-22-1892/"),("La. R.S. 22:868","https://legis.la.gov/Legis/Law.aspx?d=507749")],
 ),
+"north-carolina": dict(
+ name="North Carolina", abbr="NC", published="2026-12-01",
+ title="North Carolina Insurance Claim Help: Deadlines, Bad Faith, Complaints",
+ desc="Free North Carolina insurance claim help: the 30-day acknowledgment rule, unfair claim practices and treble damages, the 3-year suit deadline, public adjuster rules and where to complain.",
+ h1="Insurance claim help in North Carolina",
+ lead="North Carolina gives policyholders two strong tools: a suit deadline that a policy cannot shorten, and an unfair-practices law that can triple damages when an insurer mishandles a claim.",
+ short="A North Carolina insurer must <strong>acknowledge a claim within 30 days</strong> of written or electronic notice (G.S. 58-3-100(c)) and mail payment <strong>within 10 business days</strong> after a claim is settled (11 NCAC 04 .0421). Unfair claim practices listed in G.S. 58-63-15(11) can support a claim under the state's unfair and deceptive trade practices law, with <strong>treble damages and attorney's fees</strong>. You generally have <strong>3 years from the date of loss</strong> to sue, and the policy cannot shorten that.",
+ agency="North Carolina Department of Insurance", phone="(855) 408-1212",
+ complaint_url="https://www.ncdoi.gov/contactscomplaints/assistance-or-file-complaint",
+ deadlines=[
+  ("Acknowledge your claim","Within 30 days after receiving written or electronic notice of the claim.","G.S. 58-3-100(c)"),
+  ("Answer your communications","Reasonably promptly. Failing to acknowledge and act reasonably promptly on claim communications is an unfair claim practice.","G.S. 58-63-15(11)"),
+  ("Affirm or deny coverage","Within a reasonable time after proof-of-loss statements are completed. North Carolina sets no fixed day count for this step.","G.S. 58-63-15(11)"),
+  ("Pay a settled claim","Mailed or delivered within 10 business days after the claim is settled.","11 NCAC 04 .0421"),
+  ("Your suit deadline","3 years from the date of loss. A policy may not set a shorter period.","G.S. 58-44-16; 1-52(12)"),
+ ],
+ badfaith="""<p>North Carolina policyholders usually rely on two routes. The first is the <strong>unfair and deceptive trade practices</strong> statute, G.S. 75-1.1. The claim-handling misconduct listed in <strong>G.S. 58-63-15(11)</strong>, such as not attempting in good faith to settle a claim once liability is reasonably clear, does not create a lawsuit on its own, but the North Carolina Supreme Court held in <em>Gray v. North Carolina Insurance Underwriting Ass'n</em> (2000) that it can establish a violation of 75-1.1. That opens the door to <strong>treble damages and attorney's fees</strong>.</p>
+<p>The second is the common-law <strong>bad-faith tort</strong>, which can support punitive damages. Courts require a refusal to pay after the insurer recognized a valid claim, bad faith, and aggravating or outrageous conduct. You can plead both, but you cannot collect both punitive and treble damages for the same conduct.</p>""",
+ suit="""<p>North Carolina's standard fire policy statute requires at least <strong>three years</strong> to sue, and G.S. 1-52(12) sets a three-year limitation for claims under those policies. Courts have applied it to non-fire property losses too, and a policy clause giving you less time is void. Watch the start date: federal courts applying North Carolina law have held the three years run from the <strong>date of loss</strong>, not from the date the insurer denied or underpaid. A slow claim can eat most of that time.</p>""",
+ pa="""<p>North Carolina public adjusters must be licensed under Article 33A of Chapter 58. The contract must be in writing and state the <strong>exact percentage</strong> if the fee is a share of the settlement, and the adjuster may not take any fee or deposit <strong>before the claim is settled</strong> (G.S. 58-33A-60, -65). For a <strong>catastrophic incident</strong>, the Department of Insurance says the fee may not exceed <strong>10%</strong> of the settlement.</p>""",
+ extra=[("Does North Carolina's 3-year suit deadline start when my claim is denied?","Courts applying North Carolina law have held it runs from the date of loss, not the date of denial. Count three years from the day the damage happened and do not wait for the insurer to finish.")],
+ related=[("/research/bad-faith.html","Bad faith and claim handling","When handling crosses the line"),("/research/appraisal.html","Appraisal and umpire","Resolving a dispute over the amount"),("/research/underpaid-claim.html","Underpaid claim","Building the number you ask for")],
+ sources=[("G.S. 58-3-100","https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-3-100.html"),("G.S. 58-63-15","https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-63-15.html"),("11 NCAC 04 .0421","https://regulations.justia.com/states/north-carolina/title-11/chapter-04/section-0400/section-04-0421"),("G.S. 1-52","https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-52.html"),("G.S. 58-33A-60 (public adjuster fees)","https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-33A-60.html"),("Gray v. N.C. Ins. Underwriting Ass'n (2000)","https://cite.case.law/nc/352/61/")],
+),
+"south-carolina": dict(
+ name="South Carolina", abbr="SC", published="2026-12-01",
+ title="South Carolina Insurance Claim Help: 90-Day Demand, Bad Faith, Complaints",
+ desc="Free South Carolina insurance claim help: the 20-day proof-of-loss form rule, attorney's fees after a 90-day demand, the bad-faith tort, the 3-year suit rule and public adjuster limits.",
+ h1="Insurance claim help in South Carolina",
+ lead="South Carolina sets fewer day-by-day claim deadlines than some states, but it protects policyholders in two other ways: a written demand that can shift attorney's fees to the insurer, and a ban on policy clauses that cut the time to sue.",
+ short="A South Carolina insurer must send <strong>proof-of-loss forms within 20 days</strong> of notice (S.C. Code 38-59-10). If it refuses to pay a covered claim <strong>within 90 days after your demand</strong> and the refusal was without reasonable cause or in bad faith, the court adds <strong>attorney's fees</strong>, up to one-third of the judgment (38-59-40). South Carolina recognizes a <strong>bad-faith tort</strong> (<em>Nichols v. State Farm</em>, 1983), and a policy <strong>cannot shorten</strong> the three-year time to sue (15-3-140).",
+ agency="South Carolina Department of Insurance", phone="(800) 768-3467",
+ complaint_url="https://doi.sc.gov/8/Consumers",
+ deadlines=[
+  ("Send proof-of-loss forms","Within 20 days after notice of loss. If it does not, you are treated as complying with the policy's proof-of-loss requirement once you submit written proof within the policy's time.","S.C. Code 38-59-10"),
+  ("Acknowledge your communications","With reasonable promptness. South Carolina's improper-claim-practices list sets no fixed day count.","S.C. Code 38-59-20"),
+  ("Pay after your written demand","90 days after the demand. A refusal without reasonable cause or in bad faith makes the insurer pay your reasonable attorney's fees.","S.C. Code 38-59-40"),
+  ("Your suit deadline","3 years for contract claims. A policy clause setting a shorter time does not bar the suit.","S.C. Code 15-3-530; 15-3-140"),
+ ],
+ badfaith="""<p>South Carolina recognizes a <strong>tort</strong> for an insurer's bad-faith refusal to pay first-party benefits. In <em>Nichols v. State Farm</em> (1983), the state Supreme Court held that an insured who shows <strong>bad faith or unreasonable action</strong> in processing a claim can recover consequential damages, and punitive damages when the conduct was willful or in reckless disregard of the insured's rights. The flip side: if the insurer had a <strong>reasonable ground for contesting</strong> the claim, it is not bad faith.</p>
+<p>Separately, <strong>S.C. Code 38-59-40</strong> shifts attorney's fees to the insurer when it refuses to pay a covered claim within 90 days after the policyholder's demand without reasonable cause or in bad faith. The improper-claim-practices list in 38-59-20 is enforced by the Department of Insurance; a federal court has predicted it does not give policyholders a separate right to sue.</p>""",
+ suit="""<p>South Carolina's statute of limitations for contract claims is <strong>three years</strong> (S.C. Code 15-3-530), and <strong>S.C. Code 15-3-140</strong> says no contract clause can bar a suit brought within the statutory period. South Carolina courts have applied that to insurance policies, so a "suit within one year" clause does not cut your time short. When the three years start can be disputed, so do not wait on a slow claim; ask a South Carolina attorney early.</p>""",
+ pa="""<p>South Carolina public adjusters must be licensed under Chapter 92 of Title 38. Their fee may not exceed <strong>10% of the insurance settlement</strong>, they may not take a fee or deposit <strong>before settlement</strong>, and you can <strong>rescind the contract within five business days</strong> after signing (S.C. Code 38-92-120, -130).</p>""",
+ extra=[("How does the South Carolina 90-day demand work?","Send the insurer a written demand for payment of the covered loss and keep proof of the date. If it refuses to pay within 90 days and a court later finds the refusal was without reasonable cause or in bad faith, the insurer pays your reasonable attorney's fees, capped at one-third of the judgment.")],
+ related=[("/research/bad-faith.html","Bad faith and claim handling","When handling crosses the line"),("/research/appraisal.html","Appraisal and umpire","Resolving a dispute over the amount"),("/research/underpaid-claim.html","Underpaid claim","Building the number you demand")],
+ sources=[("S.C. Code Title 38, Chapter 59 (claims practices)","https://www.scstatehouse.gov/code/statmast?chapter=59&title=38"),("S.C. Code 38-59-40","https://law.justia.com/codes/south-carolina/title-38/chapter-59/section-38-59-40/"),("S.C. Code 15-3-140","https://law.justia.com/codes/south-carolina/2019/title-15/chapter-3/section-15-3-140/"),("S.C. Code Title 38, Chapter 92 (public adjusters)","https://www.scstatehouse.gov/code/t38c092.php"),("Nichols v. State Farm (1983)","https://case-law.vlex.com/vid/nichols-v-state-farm-894549963")],
+),
+"alabama": dict(
+ name="Alabama", abbr="AL", published="2026-12-01",
+ title="Alabama Insurance Claim Help: 15/30-Day Rules, Bad Faith, Suit Deadlines",
+ desc="Free Alabama insurance claim help: the 15- and 30-day claim rules in Ala. Admin. Code 482-1-125, normal and abnormal bad faith, the 6-year contract deadline, and why public adjusters are not licensed.",
+ h1="Insurance claim help in Alabama",
+ lead="Alabama handles claims differently from most states. Its deadlines are set by Department of Insurance regulation, its bad-faith law is strict, policies cannot cut your time to sue, and public adjusters are not licensed at all.",
+ short="Alabama insurers must <strong>acknowledge a claim within 15 days</strong> and <strong>accept or deny within 30 days</strong> of receiving proof of loss, with written reasons if they need more time (Ala. Admin. Code 482-1-125). A policy <strong>cannot shorten</strong> the six-year contract deadline (Ala. Code 6-2-15), but a bad-faith claim has only <strong>two years</strong>. Alabama does <strong>not license public adjusters</strong>, and the State Bar treats negotiating a claim for an insured as the practice of law.",
+ agency="Alabama Department of Insurance", phone="(334) 241-4141",
+ complaint_url="https://aldoi.gov/consumers/filecomplaint.aspx",
+ deadlines=[
+  ("Acknowledge your claim","Within 15 days of notice, unless it pays within that time.","Ala. Admin. Code 482-1-125-.06(1)"),
+  ("Send claim forms and instructions","Within 15 days of notice.","Ala. Admin. Code 482-1-125-.06(4)"),
+  ("Answer your letters","Within 15 days when your written communication asks for a response.","Ala. Admin. Code 482-1-125-.06(3)"),
+  ("Accept or deny","Within 30 days after receiving proof of loss; a denial must be in writing. If it needs more time it must say why within those 30 days, and again every 45 days.","Ala. Admin. Code 482-1-125-.07"),
+  ("Your suit deadline","Breach of contract: 6 years, and a policy clause shortening it is void. Bad faith: 2 years.","Ala. Code 6-2-34; 6-2-15; 6-2-38"),
+ ],
+ badfaith="""<p>Alabama recognized the tort of bad-faith refusal to pay in 1981 (<em>Chavers v. National Security Fire &amp; Casualty</em>), and its courts describe two versions. In the <strong>"normal"</strong> case, you must show you would be entitled to a <strong>directed verdict on the contract claim</strong>: in other words, the insurer had no legitimate or arguable reason to refuse (<em>National Savings Life Ins. Co. v. Dutton</em>, 1982). In the <strong>"abnormal"</strong> case, you show the insurer <strong>intentionally failed to determine</strong> whether it had a legitimate or arguable reason, for example by not properly investigating.</p>
+<p>That is a high bar. Alabama has not adopted the model Unfair Claims Settlement Practices Act; its handling standards come from the Department of Insurance regulation above, which matters most when you build the record of what the insurer did and did not investigate.</p>""",
+ suit="""<p>A breach-of-contract suit on a written policy has <strong>six years</strong> (Ala. Code 6-2-34), and Ala. Code 6-2-15 makes any agreement for a shorter period void, so a "suit within two years" clause does not cut that time. The <strong>bad-faith tort</strong> is different: it carries a <strong>two-year</strong> limitation (Ala. Code 6-2-38), which can expire long before the contract claim. If you think the insurer acted in bad faith, talk to an Alabama attorney well inside two years.</p>""",
+ pa="""<p>Alabama is one of the few states that <strong>does not license public adjusters</strong>. The Alabama State Bar takes the position that negotiating or adjusting a claim directly with the insurer on an insured's behalf is the practice of law, and a 2016 bill to license public adjusters did not pass. In Alabama, your options are to handle the claim yourself, hire an Alabama attorney, or get independent repair estimates to support your numbers. Be wary of anyone advertising as an "Alabama public adjuster."</p>""",
+ extra=[("Can I hire a public adjuster in Alabama?","Public adjusters are not licensed in Alabama, and the State Bar treats negotiating a claim for an insured as the practice of law. An Alabama attorney can represent you, and a contractor's written estimate can support your claim amount.")],
+ related=[("/research/bad-faith.html","Bad faith and claim handling","When handling crosses the line"),("/research/sworn-proof-of-loss.html","Sworn proof of loss","Starting Alabama's 30-day decision clock"),("/research/public-adjuster-vs-attorney.html","Public adjuster vs. attorney","Why Alabama is different")],
+ sources=[("Ala. Admin. Code ch. 482-1-125","https://admincode.legislature.state.al.us/api/chapter/482-1-125"),("Ala. Code 6-2-15","https://law.justia.com/codes/alabama/2017/title-6/chapter-2/article-1/section-6-2-15/"),("National Savings Life Ins. Co. v. Dutton (1982)","https://case-law.vlex.com/vid/national-sav-life-ins-891406251"),("NIPR: Alabama public adjusters","https://nipr.com/node/1154")],
+),
+"mississippi": dict(
+ name="Mississippi", abbr="MS", published="2026-12-01",
+ title="Mississippi Insurance Claim Help: Bad Faith, 3-Year Suit Rule, Complaints",
+ desc="Free Mississippi insurance claim help: why there are no state claim-handling deadlines, the bad-faith and punitive damages standard, the 3-year suit rule a policy cannot shorten, and the 10% public adjuster cap.",
+ h1="Insurance claim help in Mississippi",
+ lead="Mississippi has no general statute or regulation that sets day-by-day deadlines for property claims. That puts more weight on your policy, on a careful paper trail, and on two rules Mississippi does have: a protected suit deadline and a real bad-faith remedy.",
+ short="Mississippi has <strong>no general claim-handling statute or regulation</strong> setting deadlines for property insurers, so the clocks come from your policy and the courts. A policy <strong>cannot shorten</strong> the <strong>three-year</strong> time to sue (Miss. Code 15-1-5, 15-1-49). Punitive damages for bad faith require that the insurer had <strong>no arguable basis</strong> for denying the claim and acted with malice or gross negligence. Public adjuster fees are capped at <strong>10%</strong>.",
+ agency="Mississippi Insurance Department", phone="(800) 562-2957",
+ complaint_url="https://www.mid.ms.gov/mississippi-insurance-department/consumers/file-a-complaint/",
+ deadlines=[
+  ("Acknowledge, decide, pay","No fixed number of days in Mississippi statute or regulation for property claims. Your policy's terms and the courts' reasonableness standard apply.","No state rule"),
+  ("Your notice and proof of loss","Set by your policy's \"Duties after loss\" section. Read it now; missing a policy deadline can hurt the claim.","Your policy"),
+  ("Your suit deadline","3 years after the claim accrues. Any policy clause that shortens it is void.","Miss. Code 15-1-49; 15-1-5"),
+ ],
+ badfaith="""<p>Mississippi treats bad-faith claim handling as an <strong>independent tort</strong>. To recover <strong>punitive damages</strong>, you must show the insurer (1) had <strong>no arguable or legitimate basis</strong>, in fact or law, for denying or delaying the claim, and (2) acted with <strong>malice or gross negligence</strong> in disregard of your rights. Coverage must be established first. If the insurer had an arguable reason, punitive damages are off the table.</p>
+<p>Mississippi courts also allow some <strong>extra-contractual damages</strong>, such as consequential losses, on a lesser showing that the insurer lacked a reasonably arguable basis. Because Mississippi sets no handling deadlines by rule, a dated record of every request, response and delay is often the core evidence.</p>""",
+ suit="""<p>Mississippi's general limitation period is <strong>three years</strong> (Miss. Code 15-1-49), and <strong>Miss. Code 15-1-5</strong> says limitation periods cannot be changed by contract; any clause that tries is void. So a policy's "suit within one year" clause does not bind you. When the three years start (the loss, a denial, or something else) can be argued, so count from the earliest date and file before it if the claim is unresolved.</p>""",
+ pa="""<p>Mississippi public adjusters must be licensed by the Mississippi Insurance Department. Their compensation may not exceed <strong>10%</strong> of the settlement or claim proceeds (19 Miss. Admin. Code Pt. 1, R. 36.10), they may not take a fee <strong>before partial or full settlement</strong>, and a 2024 amendment limits fees on money the insurer had already offered or agreed before you signed with the adjuster (Miss. Code 83-17-523).</p>""",
+ extra=[("Does Mississippi law set a deadline for my insurer to pay a home claim?","No general statute or regulation sets one for property claims. Ask the insurer in writing for a decision date, keep a dated log, and file a complaint with the Insurance Department if the claim stalls.")],
+ related=[("/research/bad-faith.html","Bad faith and claim handling","When handling crosses the line"),("/research/appraisal.html","Appraisal and umpire","Resolving a dispute over the amount"),("/research/wind-vs-flood.html","Wind vs. flood","Who pays when both hit")],
+ sources=[("Miss. Code 15-1-5","https://law.justia.com/codes/mississippi/2020/title-15/chapter-1/section-15-1-5/"),("Miss. Code 15-1-49","https://law.justia.com/codes/mississippi/2010/title-15/1/15-1-49"),("Miss. Code 83-17-523","https://law.justia.com/codes/mississippi/2020/title-83/chapter-17/article-11/section-83-17-523/"),("19 Miss. Admin. Code Pt. 1, R. 36.10","https://www.law.cornell.edu/regulations/mississippi/19-Miss-Code-R-SS-1-36-10")],
+),
+"oklahoma": dict(
+ name="Oklahoma", abbr="OK", published="2026-12-01",
+ title="Oklahoma Insurance Claim Help: 30/60-Day Rules, Suit Deadlines, Hail Claims",
+ desc="Free Oklahoma insurance claim help: the 30- and 60-day deadlines in 36 O.S. 1250.6-.7, the 2-year wind and hail reporting rule, one-year suit clauses, bad faith and public adjuster rules.",
+ h1="Insurance claim help in Oklahoma",
+ lead="Oklahoma claims, especially hail and wind claims, often turn on two dates the policyholder controls: when the damage was reported and when suit was filed. Oklahoma lets property policies set a suit deadline as short as one year.",
+ short="An Oklahoma insurer must <strong>acknowledge a claim within 30 days</strong> (36 O.S. 1250.6) and <strong>accept, deny or explain why it needs more time within 60 days</strong> of proof of loss, with the investigation generally capped at <strong>120 days</strong> (36 O.S. 1250.7). Wind and hail claims must be <strong>reported within two years</strong>. A property policy may require suit <strong>within one year</strong> of the loss (36 O.S. 3617), and Oklahoma courts enforce it.",
+ agency="Oklahoma Insurance Department", phone="(800) 522-0071",
+ complaint_url="https://www.oid.ok.gov/consumers/file-an-online-complaint/",
+ deadlines=[
+  ("Acknowledge your claim","Within 30 days after notification, unless it pays within that time.","36 O.S. 1250.6"),
+  ("Answer your communications","Within 30 days when your communication reasonably suggests a response is expected.","36 O.S. 1250.4"),
+  ("Accept or deny","Within 60 days of properly executed proofs of loss, or tell you further investigation is needed. A denial based on a policy provision must cite it in writing.","36 O.S. 1250.7(A)"),
+  ("Finish investigating","Within 60 days of proof of loss unless not reasonably possible; generally no more than 120 days except suspected fraud or arson. The Commissioner can add 20 days after a declared catastrophe.","36 O.S. 1250.7(C)"),
+  ("Your wind and hail report","Report wind or hail damage within two years. Your policy may require faster notice.","36 O.S. 1250.5(7)"),
+  ("Your suit deadline","Whatever the policy says, but not less than 1 year from the date of loss. Many policies use 1 or 2 years.","36 O.S. 3617"),
+ ],
+ badfaith="""<p>Oklahoma recognized the bad-faith tort in <em>Christian v. American Home Assurance Co.</em> (1977): every insurer has an <strong>implied duty to deal fairly and act in good faith</strong> with its insured, and breaking it is a tort. To win, you generally must show you were covered and entitled to payment, the insurer had <strong>no reasonable basis</strong> for denying or delaying it, it did not deal fairly and in good faith, and that conduct caused your damages. A legitimate dispute over coverage or price is not bad faith by itself.</p>
+<p>Oklahoma's Unfair Claims Settlement Practices Act sets the handling standards above but does not create its own right to sue. Bad-faith tort claims carry a <strong>two-year</strong> limitation that a federal court in 2025 treated as separate from a policy's one-year suit clause.</p>""",
+ suit="""<p>Oklahoma is one of the states where a property policy <strong>can shorten</strong> the time to sue. 36 O.S. 3617 allows property policies to require suit within as little as <strong>one year from the date of loss</strong>, and Oklahoma courts enforce those clauses. Many policies use two years instead. Read the "Suit Against Us" or "Legal Action Against Us" condition today. Ongoing negotiation does not stop the clock.</p>""",
+ pa="""<p>Oklahoma public adjusters must be licensed. You can <strong>cancel a public adjuster contract within three days</strong> of signing (36 O.S. 6216.2), a percentage-fee adjuster may not take any fee <strong>before claim proceeds are paid</strong> (36 O.S. 6223), and after a declared <strong>catastrophe</strong> the fee may not exceed <strong>10%</strong> of the settlement (36 O.S. 6218). A 2025 law also restricts soliciting or accepting an <strong>assignment of post-loss benefits</strong> for property damage (36 O.S. 1230).</p>""",
+ extra=[("How long do I have to report hail damage in Oklahoma?","Oklahoma's 2022 amendment to 36 O.S. 1250.5(7) sets a two-year reporting deadline for wind and hail claims. Your policy may require notice sooner, so report as soon as you find the damage.")],
+ related=[("/disaster-recovery/hail-damage-roof.html","Hail damage to your roof","What to document before you file"),("/research/appraisal.html","Appraisal and umpire","Resolving a dispute over the amount"),("/research/bad-faith.html","Bad faith and claim handling","When handling crosses the line")],
+ sources=[("36 O.S. 1250.6","https://law.justia.com/codes/oklahoma/title-36/section-36-1250-6/"),("36 O.S. 1250.7","https://law.justia.com/codes/oklahoma/title-36/section-36-1250-7/"),("36 O.S. 3617","https://law.justia.com/codes/oklahoma/title-36/section-36-3617/"),("36 O.S. 6216.2 (public adjuster contracts)","https://law.justia.com/codes/oklahoma/2022/title-36/section-36-6216-2/"),("36 O.S. 6218 (catastrophes)","https://law.justia.com/codes/oklahoma/title-36/section-36-6218/"),("OID Bulletin 2025 law changes","https://www.oid.ok.gov/wp-content/uploads/2025/10/2025-10-16-25-1046-BUL-Formatted-Bulletin-PC-Changes.pdf")],
+),
 }
 
 CSS = open(os.path.join(os.path.dirname(__file__), "style.css")).read() if os.path.exists(os.path.join(os.path.dirname(__file__), "style.css")) else ""
@@ -156,11 +274,11 @@ def page(slug, s):
     n = s["name"]
     faqs = [
       (f"Where do I file an insurance complaint in {n}?", f"With the {s['agency']}. Filing is free and you do not need a lawyer. The consumer line is {s['phone']}."),
-      (f"Can I get free help with an insurance claim in {n}?", f"Yes. The {s['agency']} helps with complaints at no cost, legal aid organizations in {n} take some insurance cases, and our free guides and PAi Claims software help you organize the claim yourself."),
+      (f"Can I get free help with an insurance claim in {n}?", f"Yes. The {s['agency']} helps with complaints at no cost, legal aid organizations in {n} take some insurance cases, and our free guides help you organize the claim yourself."),
     ] + s["extra"]
     ld = {"@context":"https://schema.org","@graph":[
       {"@type":"Article","@id":url+"#article","headline":s["h1"],"description":s["desc"],"url":url,
-       "datePublished":TODAY,"dateModified":TODAY,"inLanguage":"en-US",
+       "datePublished":s.get("published","2026-11-30"),"dateModified":TODAY,"inLanguage":"en-US",
        "author":{"@id":BASE+"/#organization"},"publisher":{"@id":BASE+"/#organization"},
        "about":{"@type":"Thing","name":f"Insurance claims in {n}"},"spatialCoverage":{"@type":"State","name":n}},
       {"@type":"BreadcrumbList","itemListElement":[
@@ -262,9 +380,10 @@ footer{{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 44px;fon
 <a href="./request-claim-file-and-policy.html"><strong>Request your claim file</strong><span>Get the policy and the insurer's notes</span></a>
 </div>
 
-<div class="cta"><strong>Organize your {n} claim for free</strong>
-<p>PAi Claims is Windows software from our nonprofit. It keeps your photos, letters, policy and estimates in one claim record, builds a line-item repair estimate, and helps you draft claim letters. Your files stay on your computer.</p>
-<a class="btn" href="https://apps.microsoft.com/detail/9P255VXPD5B4">Get PAi Claims</a></div>
+<div class="cta"><strong>Need a real person?</strong>
+<p>Get a written repair estimate from a former licensed general contractor with 12+ years in construction and renovation. Flat fee, quoted up front. The estimate is yours to submit to your insurer.</p>
+<a class="btn" href="sms:+17273367430?body=Repair%20estimate%20request" data-funnel-step="estimate-request" data-product="estimate" data-channel="text">Text 727-336-7430</a> &nbsp; <a class="btn" href="mailto:support@yprivateai.com?subject=Repair%20estimate%20request" data-funnel-step="estimate-request" data-product="estimate" data-channel="email">Email us</a>
+<p style="font-size:13px;color:var(--dim);margin:14px 0 0">We don't adjust or negotiate claims. For negotiation help, contact {'an Alabama attorney' if slug=='alabama' else 'a licensed public adjuster or attorney in your state'}.</p></div>
 
 <h2>Sources</h2>
 <ul>
