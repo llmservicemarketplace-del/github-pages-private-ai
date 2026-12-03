@@ -1,0 +1,148 @@
+{
+  "affiliate_tag": "yprivateai-20",
+  "disclosure": "As an Amazon Associate, NFCcop earns from qualifying purchases, at no extra cost to you. Every dollar supports our free help programs.",
+  "max_links_per_page": 8,
+  "kits": [
+    {
+      "id": "roof-tarp",
+      "name": "Emergency Roof Tarp Kit",
+      "guide": "/disaster-recovery/",
+      "items": [
+        {
+          "id": "tarp",
+          "name": "Heavy-duty tarp (12 mil or thicker, UV-resistant)",
+          "keywords": [
+            "heavy-duty tarp",
+            "roof tarp",
+            "tarps",
+            "tarp"
+          ],
+          "search": "heavy duty tarp 12 mil uv resistant"
+        },
+        {
+          "id": "furring",
+          "name": "Furring strips / 1x3 boards (to batten tarp edges)",
+          "keywords": [
+            "furring strips",
+            "furring strip",
+            "batten boards",
+            "1x3"
+          ],
+          "search": "furring strips 1x3"
+        },
+        {
+          "id": "capnails",
+          "name": "Plastic cap nails",
+          "keywords": [
+            "cap nails",
+            "plastic cap nails"
+          ],
+          "search": "plastic cap roofing nails"
+        },
+        {
+          "id": "screws",
+          "name": "Exterior deck screws",
+          "keywords": [
+            "deck screws",
+            "exterior screws"
+          ],
+          "search": "exterior deck screws 2.5 inch"
+        },
+        {
+          "id": "sandbags",
+          "name": "Sandbags (for weighting edges)",
+          "keywords": [
+            "sandbags",
+            "sandbag"
+          ],
+          "search": "empty sandbags"
+        },
+        {
+          "id": "bungee",
+          "name": "Ball bungees / tarp straps",
+          "keywords": [
+            "ball bungees",
+            "bungee cords",
+            "bungees",
+            "bungee"
+          ],
+          "search": "ball bungee tarp straps"
+        },
+        {
+          "id": "anchors",
+          "name": "Ground anchors / stakes",
+          "keywords": [
+            "ground anchors",
+            "tarp anchors",
+            "anchors"
+          ],
+          "search": "ground anchor stakes"
+        },
+        {
+          "id": "harness",
+          "name": "Roofing fall-protection kit",
+          "keywords": [
+            "fall protection",
+            "safety harness",
+            "roof harness"
+          ],
+          "search": "roofing fall protection kit harness"
+        }
+      ]
+    },
+    {
+      "id": "water-cleanup",
+      "name": "Water Damage Cleanup Kit",
+      "guide": "/disaster-recovery/",
+      "items": [
+        {
+          "id": "wetvac",
+          "name": "Wet/dry shop vacuum",
+          "keywords": [
+            "wet/dry vac",
+            "wet-dry vac",
+            "shop vac",
+            "shop vacuum"
+          ],
+          "search": "wet dry shop vacuum"
+        },
+        {
+          "id": "dehumidifier",
+          "name": "Dehumidifier",
+          "keywords": [
+            "dehumidifiers",
+            "dehumidifier"
+          ],
+          "search": "dehumidifier large room"
+        },
+        {
+          "id": "airmover",
+          "name": "Air mover / floor fan",
+          "keywords": [
+            "air movers",
+            "air mover",
+            "floor fan"
+          ],
+          "search": "air mover carpet dryer fan"
+        },
+        {
+          "id": "moisture",
+          "name": "Moisture meter",
+          "keywords": [
+            "moisture meter"
+          ],
+          "search": "pin moisture meter drywall wood"
+        },
+        {
+          "id": "n95",
+          "name": "N95 respirators",
+          "keywords": [
+            "n95",
+            "respirator"
+          ],
+          "search": "n95 respirator mask"
+        }
+      ]
+    }
+  ]
+}

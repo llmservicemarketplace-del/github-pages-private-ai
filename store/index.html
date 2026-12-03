@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recovery Supply Lists | NFCcop Store</title>
+<meta name="description" content="Contractor-picked supply lists for emergency roof tarping and water damage cleanup. Purchases through these links support NFCcop's free help programs.">
+<link rel="canonical" href="https://yprivateai.com/store/">
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:900px;margin:0 auto;padding:1.5rem;line-height:1.55;color:#1b1f24}
+  h1{margin-bottom:.2rem} .lede{opacity:.85;margin-top:0}
+  .kit{border:1px solid #d7dbe0;border-radius:10px;padding:1rem 1.25rem;margin:1.25rem 0}
+  .kit h2{margin:.2rem 0 .6rem}
+  .kit ul{list-style:none;padding:0;margin:0}
+  .kit li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-top:1px solid #eef0f2}
+  .kit li:first-child{border-top:none}
+  .kit a.buy{white-space:nowrap;font-weight:600}
+  .guide{font-size:.9rem}
+  .note{font-size:.88rem;background:#f5f7f9;border-radius:8px;padding:.8rem 1rem}
+</style>
+</head>
+<body>
+<main data-no-shop>
+  <p><a href="/">← Back to NFCcop help</a></p>
+  <h1>Recovery Supply Lists</h1>
+  <p class="lede">What a licensed contractor would actually grab for each job, in one place.</p>
+  <p class="note" id="disclosure"></p>
+  <div id="kits">Loading supply lists…</div>
+  <p class="note">Safety first: never go on a wet or storm-damaged roof without fall protection, and stay off it entirely if the decking is soft or sagging. If in doubt, wait for a professional.</p>
+</main>
+<script>
+fetch("/store/products.json").then(r=>r.json()).then(cfg=>{
+  document.getElementById("disclosure").textContent = cfg.disclosure;
+  const u = q => "https://www.amazon.com/s?k="+encodeURIComponent(q)+"&tag="+encodeURIComponent(cfg.affiliate_tag);
+  const box = document.getElementById("kits"); box.textContent = "";
+  cfg.kits.forEach(k=>{
+    const sec = document.createElement("section"); sec.className="kit"; sec.id=k.id;
+    const h = document.createElement("h2"); h.textContent = k.name; sec.appendChild(h);
+    const ul = document.createElement("ul");
+    k.items.forEach(it=>{
+      const li=document.createElement("li");
+      const s=document.createElement("span"); s.textContent=it.name;
+      const a=document.createElement("a"); a.className="buy"; a.href=u(it.search); a.rel="sponsored nofollow noopener"; a.target="_blank"; a.textContent="Shop →";
+      li.append(s,a); ul.appendChild(li);
+    });
+    sec.appendChild(ul);
+    if(k.guide){const g=document.createElement("p");g.className="guide";const ga=document.createElement("a");ga.href=k.guide;ga.textContent="Read the step-by-step guide";g.appendChild(ga);sec.appendChild(g);}
+    box.appendChild(sec);
+  });
+}).catch(()=>{document.getElementById("kits").textContent="Supply lists are unavailable right now.";});
+</script>
+</body>
+</html>
