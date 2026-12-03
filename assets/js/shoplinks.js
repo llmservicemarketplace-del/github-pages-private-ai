@@ -20,13 +20,14 @@
     if (!root || root.hasAttribute("data-no-shop")) return;
     var terms = [];
     cfg.kits.forEach(function (k) { k.items.forEach(function (it) {
-      it.keywords.forEach(function (w) { terms.push({ w: w, item: it }); });
+      if (it.pattern) terms.push({ src: it.pattern, len: it.pattern.length, item: it });
+      (it.keywords || []).forEach(function (w) { terms.push({ src: esc(w), len: w.length, item: it }); });
     }); });
-    terms.sort(function (a, b) { return b.w.length - a.w.length; }); // longest phrase wins ("roof tarp" before "tarp")
+    terms.sort(function (a, b) { return b.len - a.len; }); // longer/more specific phrases first ("roof tarp" before "tarp")
     var used = {}, count = 0, max = cfg.max_links_per_page || 8;
     terms.forEach(function (t) {
       if (count >= max || used[t.item.id]) return;
-      var re = new RegExp("\\b" + esc(t.w) + "\\b", "i");
+      var re = new RegExp("\\b(?:" + t.src + ")\\b", "i");
       var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
       var node;
       while ((node = walker.nextNode())) {
@@ -35,6 +36,11 @@
         // never sell what the sentence warns against ("do not use bungee cords", "avoid", "never")
         var before = node.nodeValue.slice(0, m.index).split(/[.!?]/).pop();
         if (NEG.test(before)) continue;
+        // per-product context guard: skip if the sentence is about a hazard or disposal of this item
+        if (t.item.skip_if) {
+          var rest = node.nodeValue.slice(m.index).split(/[.!?]/)[0];
+          if (new RegExp(t.item.skip_if, "i").test(before + rest)) continue;
+        }
         var after = node.splitText(m.index);
         after.nodeValue = after.nodeValue.slice(m[0].length);
         var a = document.createElement("a");

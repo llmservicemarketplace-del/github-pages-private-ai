@@ -6,7 +6,6 @@
     {
       "id": "roof-tarp",
       "name": "Emergency Roof Tarp Kit",
-      "guide": "/disaster-recovery/roof-tarp-guide.html",
       "items": [
         {
           "id": "tarp",
@@ -81,68 +80,484 @@
         {
           "id": "harness",
           "name": "Roofing fall-protection kit",
-          "keywords": [
-            "fall protection",
-            "safety harness",
-            "roof harness"
-          ],
-          "search": "roofing fall protection kit harness"
+          "keywords": [],
+          "search": "roofing fall protection kit harness",
+          "pattern": "fall[- ]protection(?: kit)?|safety harness|roof harness|harness"
         }
-      ]
+      ],
+      "guide": "/disaster-recovery/roof-tarp-guide.html"
     },
     {
-      "id": "water-cleanup",
-      "name": "Water Damage Cleanup Kit",
-      "guide": "/disaster-recovery/flood-cleanup.html",
+      "id": "power-lighting",
+      "name": "Power & Lighting",
       "items": [
         {
-          "id": "wetvac",
-          "name": "Wet/dry shop vacuum",
-          "keywords": [
-            "wet/dry vac",
-            "wet-dry vac",
-            "shop vac",
-            "shop vacuum"
-          ],
-          "search": "wet dry shop vacuum"
+          "id": "portable-generator",
+          "name": "Portable generator",
+          "pattern": "portable generators?|generators?",
+          "search": "portable generator",
+          "skip_if": "burning fuel|poison|exhaust"
         },
+        {
+          "id": "batteries",
+          "name": "Batteries",
+          "pattern": "batteries",
+          "search": "aa aaa batteries bulk",
+          "skip_if": "dispos|hazardous|chemicals|recycl"
+        },
+        {
+          "id": "flashlight",
+          "name": "Flashlight",
+          "pattern": "flashlights?",
+          "search": "led flashlight"
+        },
+        {
+          "id": "heavy-duty-outdoor-extension-cord",
+          "name": "Heavy-duty outdoor extension cord",
+          "pattern": "extension cords?",
+          "search": "heavy duty outdoor extension cord 12 gauge",
+          "skip_if": "overheat|space heater|power strips"
+        },
+        {
+          "id": "power-bank",
+          "name": "Power bank",
+          "pattern": "power banks?|portable chargers?",
+          "search": "power bank portable charger"
+        },
+        {
+          "id": "car-power-inverter",
+          "name": "Car power inverter",
+          "pattern": "power inverters?|inverters?",
+          "search": "car power inverter"
+        },
+        {
+          "id": "battery-lantern",
+          "name": "Battery lantern",
+          "pattern": "lanterns?",
+          "search": "battery led lantern"
+        },
+        {
+          "id": "gas-can",
+          "name": "Gas can",
+          "pattern": "gas cans?|fuel cans?",
+          "search": "gas can 5 gallon"
+        },
+        {
+          "id": "portable-power-station",
+          "name": "Portable power station",
+          "pattern": "portable power stations?|power stations?",
+          "search": "portable power station"
+        },
+        {
+          "id": "fuel-stabilizer",
+          "name": "Fuel stabilizer",
+          "pattern": "fuel stabilizer",
+          "search": "fuel stabilizer"
+        }
+      ],
+      "guide": "/disaster-recovery/generator-safety.html"
+    },
+    {
+      "id": "cleanup-gear",
+      "name": "Cleanup Gear",
+      "items": [
+        {
+          "id": "n95-respirator",
+          "name": "N95 respirator",
+          "pattern": "n95s?|respirators?",
+          "search": "n95 respirator mask"
+        },
+        {
+          "id": "bleach",
+          "name": "Bleach",
+          "pattern": "bleach",
+          "search": "household bleach"
+        },
+        {
+          "id": "work-gloves",
+          "name": "Work gloves",
+          "pattern": "work gloves|heavy[- ]duty gloves",
+          "search": "work gloves"
+        },
+        {
+          "id": "safety-glasses",
+          "name": "Safety glasses",
+          "pattern": "safety glasses|goggles",
+          "search": "safety glasses"
+        },
+        {
+          "id": "ladder",
+          "name": "Ladder",
+          "pattern": "ladders?",
+          "search": "extension ladder"
+        },
+        {
+          "id": "rubber-boots",
+          "name": "Rubber boots",
+          "pattern": "rubber boots|waterproof boots|rain boots",
+          "search": "rubber boots"
+        },
+        {
+          "id": "mop-and-bucket",
+          "name": "Mop and bucket",
+          "pattern": "mops?|buckets?",
+          "search": "mop and bucket"
+        },
+        {
+          "id": "shovel",
+          "name": "Shovel",
+          "pattern": "shovels?",
+          "search": "square shovel"
+        },
+        {
+          "id": "hard-hat",
+          "name": "Hard hat",
+          "pattern": "hard hats?",
+          "search": "hard hat"
+        },
+        {
+          "id": "disinfectant",
+          "name": "Disinfectant",
+          "pattern": "disinfectants?",
+          "search": "disinfectant spray"
+        },
+        {
+          "id": "contractor-trash-bags",
+          "name": "Contractor trash bags",
+          "pattern": "contractor bags|heavy[- ]duty (?:trash )?bags|trash bags",
+          "search": "contractor trash bags 42 gallon"
+        },
+        {
+          "id": "utility-knife",
+          "name": "Utility knife",
+          "pattern": "utility knife|box cutter",
+          "search": "utility knife"
+        }
+      ],
+      "guide": "/disaster-recovery/storm-cleanup.html"
+    },
+    {
+      "id": "emergency-kit",
+      "name": "Emergency Kit",
+      "items": [
+        {
+          "id": "go-bag",
+          "name": "Go bag",
+          "pattern": "go[- ]bags?|bug[- ]out bags?|emergency backpack",
+          "search": "emergency go bag backpack"
+        },
+        {
+          "id": "noaa-weather-radio",
+          "name": "NOAA weather radio",
+          "pattern": "weather radios?|noaa radio|crank radio",
+          "search": "noaa weather radio hand crank"
+        },
+        {
+          "id": "first-aid-kit",
+          "name": "First aid kit",
+          "pattern": "first[- ]aid kits?",
+          "search": "first aid kit"
+        },
+        {
+          "id": "manual-can-opener",
+          "name": "Manual can opener",
+          "pattern": "can openers?",
+          "search": "manual can opener"
+        },
+        {
+          "id": "duct-tape",
+          "name": "Duct tape",
+          "pattern": "duct tape",
+          "search": "duct tape heavy duty"
+        },
+        {
+          "id": "bicycle-helmet",
+          "name": "Helmet (head protection)",
+          "pattern": "helmets?",
+          "search": "helmet"
+        },
+        {
+          "id": "rope",
+          "name": "Rope",
+          "pattern": "rope|paracord",
+          "search": "rope paracord",
+          "skip_if": "harness|fall[- ]protection"
+        }
+      ],
+      "guide": "/disaster-recovery/emergency-go-bag.html"
+    },
+    {
+      "id": "water-damage",
+      "name": "Water Damage",
+      "items": [
         {
           "id": "dehumidifier",
           "name": "Dehumidifier",
-          "keywords": [
-            "dehumidifiers",
-            "dehumidifier"
-          ],
+          "pattern": "dehumidifiers?",
           "search": "dehumidifier large room"
         },
         {
-          "id": "airmover",
-          "name": "Air mover / floor fan",
-          "keywords": [
-            "air movers",
-            "air mover",
-            "floor fan"
-          ],
-          "search": "air mover carpet dryer fan"
+          "id": "wet-dry-vac",
+          "name": "Wet/dry vac",
+          "pattern": "wet[/-]dry vac(?:uum)?s?|shop vac(?:uum)?s?",
+          "search": "wet dry shop vacuum"
         },
         {
-          "id": "moisture",
+          "id": "moisture-meter",
           "name": "Moisture meter",
-          "keywords": [
-            "moisture meter"
-          ],
-          "search": "pin moisture meter drywall wood"
+          "pattern": "moisture meters?",
+          "search": "moisture meter"
+        }
+      ],
+      "guide": "/disaster-recovery/flood-cleanup.html"
+    },
+    {
+      "id": "home-safety",
+      "name": "Home Safety",
+      "items": [
+        {
+          "id": "carbon-monoxide-alarm",
+          "name": "Carbon monoxide alarm",
+          "pattern": "carbon monoxide (?:alarms?|detectors?)|co (?:alarms?|detectors?)",
+          "search": "carbon monoxide detector battery"
         },
         {
-          "id": "n95",
-          "name": "N95 respirators",
-          "keywords": [
-            "n95",
-            "respirator"
-          ],
-          "search": "n95 respirator mask"
+          "id": "smoke-alarm",
+          "name": "Smoke alarm",
+          "pattern": "smoke (?:alarms?|detectors?)",
+          "search": "smoke detector 10 year battery"
+        },
+        {
+          "id": "gfci-outlet-tester",
+          "name": "GFCI outlet tester",
+          "pattern": "gfci (?:testers?|outlets?)|outlet testers?",
+          "search": "gfci outlet tester"
         }
-      ]
+      ],
+      "guide": "/disaster-recovery/carbon-monoxide-poisoning.html"
+    },
+    {
+      "id": "cold-weather",
+      "name": "Cold Weather",
+      "items": [
+        {
+          "id": "space-heater",
+          "name": "Space heater",
+          "pattern": "space heaters?",
+          "search": "space heater tip over shut off",
+          "skip_if": "unvented|fire hazard"
+        },
+        {
+          "id": "ice-melt",
+          "name": "Ice melt",
+          "pattern": "ice melt|rock salt",
+          "search": "ice melt pet safe"
+        },
+        {
+          "id": "roof-rake",
+          "name": "Roof rake",
+          "pattern": "roof rakes?",
+          "search": "snow roof rake"
+        }
+      ],
+      "guide": "/disaster-recovery/space-heater-safety.html"
+    },
+    {
+      "id": "tree-debris",
+      "name": "Tree & Debris",
+      "items": [
+        {
+          "id": "chainsaw",
+          "name": "Chainsaw",
+          "pattern": "chainsaws?",
+          "search": "chainsaw"
+        },
+        {
+          "id": "chainsaw-chaps",
+          "name": "Chainsaw chaps",
+          "pattern": "chainsaw chaps|chaps",
+          "search": "chainsaw chaps"
+        }
+      ],
+      "guide": "/disaster-recovery/chainsaw-safety-storm-cleanup.html"
+    },
+    {
+      "id": "storm-prep",
+      "name": "Storm Prep",
+      "items": [
+        {
+          "id": "plywood",
+          "name": "Plywood",
+          "pattern": "plywood",
+          "search": "plywood sheets"
+        },
+        {
+          "id": "storm-shutters",
+          "name": "Storm shutters",
+          "pattern": "storm shutters?|hurricane shutters?",
+          "search": "hurricane shutters"
+        }
+      ],
+      "guide": "/disaster-recovery/hurricane-window-protection.html"
+    },
+    {
+      "id": "flood",
+      "name": "Flood",
+      "items": [
+        {
+          "id": "sump-pump",
+          "name": "Sump pump",
+          "pattern": "sump pumps?",
+          "search": "submersible sump pump"
+        },
+        {
+          "id": "battery-backup-sump-pump",
+          "name": "Battery backup sump pump",
+          "pattern": "battery backup (?:sump )?pumps?|backup sump pump",
+          "search": "battery backup sump pump"
+        },
+        {
+          "id": "water-leak-alarm",
+          "name": "Water leak alarm",
+          "pattern": "(?:water )?leak (?:alarms?|detectors?|sensors?)|water alarms?",
+          "search": "water leak detector alarm"
+        }
+      ],
+      "guide": "/disaster-recovery/sump-pump-failure.html"
+    },
+    {
+      "id": "food-safety",
+      "name": "Food Safety",
+      "items": [
+        {
+          "id": "cooler",
+          "name": "Cooler",
+          "pattern": "coolers?|ice chest",
+          "search": "cooler large"
+        },
+        {
+          "id": "appliance-thermometer",
+          "name": "Appliance thermometer",
+          "pattern": "appliance thermometers?|refrigerator thermometers?|fridge thermometers?|freezer thermometers?",
+          "search": "refrigerator freezer thermometer"
+        }
+      ],
+      "guide": "/disaster-recovery/food-safety-power-outage.html"
+    },
+    {
+      "id": "documents",
+      "name": "Documents",
+      "items": [
+        {
+          "id": "waterproof-document-pouch",
+          "name": "Waterproof document pouch",
+          "pattern": "waterproof (?:document )?(?:bags?|pouch(?:es)?)|dry bags?",
+          "search": "waterproof document pouch"
+        }
+      ],
+      "guide": "/disaster-recovery/hurricane-prep-checklist.html"
+    },
+    {
+      "id": "air-quality",
+      "name": "Air Quality",
+      "items": [
+        {
+          "id": "merv-13-furnace-filter",
+          "name": "MERV 13 furnace filter",
+          "pattern": "merv[- ]?13|furnace filters?|hvac filters?",
+          "search": "merv 13 filter 20x20"
+        },
+        {
+          "id": "hepa-air-purifier",
+          "name": "HEPA air purifier",
+          "pattern": "air purifiers?|hepa (?:filters?|purifiers?)",
+          "search": "hepa air purifier"
+        },
+        {
+          "id": "box-fan",
+          "name": "Box fan",
+          "pattern": "box fans?",
+          "search": "box fan 20 inch"
+        }
+      ],
+      "guide": "/disaster-recovery/wildfire-smoke-safety.html"
+    },
+    {
+      "id": "baby",
+      "name": "Baby",
+      "items": [
+        {
+          "id": "diapers-and-wipes",
+          "name": "Diapers and wipes",
+          "pattern": "diapers|baby wipes",
+          "search": "diapers"
+        }
+      ],
+      "guide": "/disaster-recovery/infant-emergency-kit.html"
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "items": [
+        {
+          "id": "water-filter",
+          "name": "Water filter",
+          "pattern": "water filters?",
+          "search": "portable water filter"
+        },
+        {
+          "id": "water-storage-containers",
+          "name": "Water storage containers",
+          "pattern": "water (?:storage )?containers?|water jugs?",
+          "search": "water storage container 5 gallon"
+        }
+      ],
+      "guide": "/disaster-recovery/boil-water-notice.html"
+    },
+    {
+      "id": "vehicle",
+      "name": "Vehicle",
+      "items": [
+        {
+          "id": "jumper-cables",
+          "name": "Jumper cables",
+          "pattern": "jumper cables|jump starters?",
+          "search": "portable jump starter"
+        },
+        {
+          "id": "ice-scraper",
+          "name": "Ice scraper",
+          "pattern": "ice scrapers?",
+          "search": "ice scraper"
+        }
+      ],
+      "guide": "/disaster-recovery/winter-storm-prep-checklist.html"
+    },
+    {
+      "id": "pets",
+      "name": "Pets",
+      "items": [
+        {
+          "id": "pet-carrier",
+          "name": "Pet carrier",
+          "pattern": "pet carriers?|crates?",
+          "search": "pet carrier"
+        }
+      ],
+      "guide": "/disaster-recovery/pets-in-disasters.html"
+    },
+    {
+      "id": "fire-recovery",
+      "name": "Fire Recovery",
+      "items": [
+        {
+          "id": "smoke-odor-sponge",
+          "name": "Smoke odor sponge",
+          "pattern": "soot sponges?|dry cleaning sponges?|chemical sponges?",
+          "search": "soot sponge"
+        }
+      ],
+      "guide": "/disaster-recovery/smoke-damage-cleanup.html"
     }
   ]
 }
