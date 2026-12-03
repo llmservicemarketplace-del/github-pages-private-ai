@@ -96,7 +96,7 @@
           "name": "Portable generator",
           "pattern": "portable generators?|generators?",
           "search": "portable generator",
-          "skip_if": "burning fuel|poison|exhaust"
+          "skip_if": "burning fuel|poison|exhaust|garage|indoors|inside"
         },
         {
           "id": "batteries",
@@ -189,7 +189,8 @@
           "id": "ladder",
           "name": "Ladder",
           "pattern": "ladders?",
-          "search": "extension ladder"
+          "search": "extension ladder",
+          "skip_if": "escape ladder"
         },
         {
           "id": "rubber-boots",
@@ -232,6 +233,18 @@
           "name": "Utility knife",
           "pattern": "utility knife|box cutter",
           "search": "utility knife"
+        },
+        {
+          "id": "nitrile-rubber-gloves",
+          "name": "Nitrile / rubber gloves",
+          "pattern": "(?:long )?(?:nitrile|rubber)(?: or rubber)? gloves",
+          "search": "long nitrile gloves heavy duty"
+        },
+        {
+          "id": "storage-bins",
+          "name": "Storage bins",
+          "pattern": "plastic storage bins?",
+          "search": "plastic storage bins with lids"
         }
       ],
       "guide": "/disaster-recovery/storm-cleanup.html"
@@ -282,6 +295,18 @@
           "pattern": "rope|paracord",
           "search": "rope paracord",
           "skip_if": "harness|fall[- ]protection"
+        },
+        {
+          "id": "emergency-whistle",
+          "name": "Emergency whistle",
+          "pattern": "whistles?",
+          "search": "emergency whistle"
+        },
+        {
+          "id": "headlamp",
+          "name": "Headlamp",
+          "pattern": "headlamps?",
+          "search": "led headlamp"
         }
       ],
       "guide": "/disaster-recovery/emergency-go-bag.html"
@@ -307,6 +332,12 @@
           "name": "Moisture meter",
           "pattern": "moisture meters?",
           "search": "moisture meter"
+        },
+        {
+          "id": "mold-cleaner-hard-surfaces",
+          "name": "Mold cleaner (hard surfaces)",
+          "pattern": "mold (?:cleaners?|removers?)",
+          "search": "mold cleaner hard surfaces"
         }
       ],
       "guide": "/disaster-recovery/flood-cleanup.html"
@@ -332,6 +363,18 @@
           "name": "GFCI outlet tester",
           "pattern": "gfci (?:testers?|outlets?)|outlet testers?",
           "search": "gfci outlet tester"
+        },
+        {
+          "id": "abc-fire-extinguisher",
+          "name": "ABC fire extinguisher",
+          "pattern": "(?:abc-rated )?fire extinguishers?",
+          "search": "abc fire extinguisher home"
+        },
+        {
+          "id": "fire-escape-ladder",
+          "name": "Fire escape ladder",
+          "pattern": "(?:fire )?escape ladders?",
+          "search": "fire escape ladder 2 story"
         }
       ],
       "guide": "/disaster-recovery/carbon-monoxide-poisoning.html"
@@ -358,6 +401,48 @@
           "name": "Roof rake",
           "pattern": "roof rakes?",
           "search": "snow roof rake"
+        },
+        {
+          "id": "cold-weather-sleeping-bag",
+          "name": "Cold-weather sleeping bag",
+          "pattern": "sleeping bags?",
+          "search": "cold weather sleeping bag"
+        },
+        {
+          "id": "emergency-wool-blankets",
+          "name": "Emergency / wool blankets",
+          "pattern": "mylar (?:emergency )?blankets?|emergency blankets?|wool blankets?|space blankets?",
+          "search": "mylar emergency blankets"
+        },
+        {
+          "id": "hand-warmers",
+          "name": "Hand warmers",
+          "pattern": "hand warmers?",
+          "search": "hand warmers"
+        },
+        {
+          "id": "foam-pipe-insulation",
+          "name": "Foam pipe insulation",
+          "pattern": "(?:foam )?pipe insulation|insulate (?:exposed )?pipes",
+          "search": "foam pipe insulation"
+        },
+        {
+          "id": "pipe-heat-tape-thermostat",
+          "name": "Pipe heat tape (thermostat)",
+          "pattern": "heat tape|heat cables?",
+          "search": "pipe heat tape with thermostat"
+        },
+        {
+          "id": "outdoor-faucet-covers",
+          "name": "Outdoor faucet covers",
+          "pattern": "faucet covers?",
+          "search": "insulated outdoor faucet cover"
+        },
+        {
+          "id": "water-shutoff-curb-key",
+          "name": "Water shutoff (curb) key",
+          "pattern": "(?:water )?shutoff keys?|curb keys?",
+          "search": "water meter curb key"
         }
       ],
       "guide": "/disaster-recovery/space-heater-safety.html"
@@ -440,6 +525,12 @@
           "name": "Appliance thermometer",
           "pattern": "appliance thermometers?|refrigerator thermometers?|fridge thermometers?|freezer thermometers?",
           "search": "refrigerator freezer thermometer"
+        },
+        {
+          "id": "food-thermometer",
+          "name": "Food thermometer",
+          "pattern": "food thermometers?",
+          "search": "instant read food thermometer"
         }
       ],
       "guide": "/disaster-recovery/food-safety-power-outage.html"
@@ -503,13 +594,20 @@
           "id": "water-filter",
           "name": "Water filter",
           "pattern": "water filters?",
-          "search": "portable water filter"
+          "search": "portable water filter",
+          "skip_if": "cartridge|refrigerator|fridge"
         },
         {
           "id": "water-storage-containers",
           "name": "Water storage containers",
           "pattern": "water (?:storage )?containers?|water jugs?",
           "search": "water storage container 5 gallon"
+        },
+        {
+          "id": "water-purification-tablets",
+          "name": "Water purification tablets",
+          "pattern": "(?:water )?purification tablets",
+          "search": "water purification tablets"
         }
       ],
       "guide": "/disaster-recovery/boil-water-notice.html"
@@ -529,6 +627,18 @@
           "name": "Ice scraper",
           "pattern": "ice scrapers?",
           "search": "ice scraper"
+        },
+        {
+          "id": "winter-car-emergency-kit",
+          "name": "Winter car emergency kit",
+          "pattern": "(?:winter )?car (?:winter |emergency )?kits?",
+          "search": "winter car emergency kit"
+        },
+        {
+          "id": "traction-aid-litter-mats",
+          "name": "Traction aid (litter / mats)",
+          "pattern": "(?:cat|kitty) litter|traction mats?",
+          "search": "tire traction mats"
         }
       ],
       "guide": "/disaster-recovery/winter-storm-prep-checklist.html"
