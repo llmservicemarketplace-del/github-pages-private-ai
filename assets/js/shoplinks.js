@@ -68,5 +68,5 @@
   var css = document.createElement("style");
   css.textContent = ".shop-link{text-decoration:underline dotted;text-underline-offset:3px}.shop-link::after{content:' \\1F6D2';font-size:.8em}.shop-disclosure{font-size:.85em;opacity:.8;border-top:1px solid #ccc;padding-top:.6em;margin-top:2em}";
   document.head.appendChild(css);
-  fetch("/store/products.json").then(function (r) { return r.json(); }).then(run).catch(function () {});
+  fetch("/store/products.json?h=" + Math.floor(Date.now() / 3600000)).then(function (r) { return r.json(); }).then(run).catch(function () {});
 })();
