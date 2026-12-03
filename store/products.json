@@ -6,7 +6,7 @@
     {
       "id": "roof-tarp",
       "name": "Emergency Roof Tarp Kit",
-      "guide": "/disaster-recovery/",
+      "guide": "/disaster-recovery/roof-tarp-guide.html",
       "items": [
         {
           "id": "tarp",
@@ -93,7 +93,7 @@
     {
       "id": "water-cleanup",
       "name": "Water Damage Cleanup Kit",
-      "guide": "/disaster-recovery/",
+      "guide": "/disaster-recovery/flood-cleanup.html",
       "items": [
         {
           "id": "wetvac",
