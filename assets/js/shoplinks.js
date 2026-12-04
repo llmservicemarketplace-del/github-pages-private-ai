@@ -50,6 +50,7 @@
         a.className = "shop-link";
         a.title = "Shop: " + t.item.name + " (supports NFCcop)";
         a.textContent = m[0];
+        a.dataset.shopItem = t.item.id;
         node.parentNode.insertBefore(a, after);
         used[t.item.id] = true; count++;
         break;
@@ -65,6 +66,21 @@
       root.appendChild(p);
     }
   }
+  // Shop clicks are a commercial signal: GA4 event only. In Google Ads, import it as a
+  // SECONDARY action, category "Other" (Ad Grants policy), never a primary conversion.
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[href*='amazon.com/']") : null;
+    if (!a || typeof window.gtag !== "function") return;
+    try {
+      window.gtag("event", "shop_link_click", {
+        item_id: a.dataset.shopItem || "",
+        link_text: (a.textContent || "").trim().slice(0, 80),
+        page_path: location.pathname,
+        placement: a.classList.contains("shop-link") ? "in_guide" : "store_page",
+        transport_type: "beacon"
+      });
+    } catch (_) {}
+  }, true);
   var css = document.createElement("style");
   css.textContent = ".shop-link{text-decoration:underline dotted;text-underline-offset:3px}.shop-link::after{content:' \\1F6D2';font-size:.8em}.shop-disclosure{font-size:.85em;opacity:.8;border-top:1px solid #ccc;padding-top:.6em;margin-top:2em}";
   document.head.appendChild(css);

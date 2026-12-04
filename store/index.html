@@ -18,6 +18,14 @@
   .guide{font-size:.9rem}
   .note{font-size:.88rem;background:#f5f7f9;border-radius:8px;padding:.8rem 1rem}
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WHE8ZTJQG8"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-WHE8ZTJQG8');
+gtag('config', 'AW-18465563654');
+</script>
 </head>
 <body>
 <main data-no-shop>
@@ -40,7 +48,7 @@ fetch("/store/products.json").then(r=>r.json()).then(cfg=>{
     k.items.forEach(it=>{
       const li=document.createElement("li");
       const s=document.createElement("span"); s.textContent=it.name;
-      const a=document.createElement("a"); a.className="buy"; a.href=u(it.search); a.rel="sponsored nofollow noopener"; a.target="_blank"; a.textContent="Shop →";
+      const a=document.createElement("a"); a.className="buy";a.dataset.shopItem=it.id; a.href=u(it.search); a.rel="sponsored nofollow noopener"; a.target="_blank"; a.textContent="Shop →";
       li.append(s,a); ul.appendChild(li);
     });
     sec.appendChild(ul);
@@ -49,5 +57,6 @@ fetch("/store/products.json").then(r=>r.json()).then(cfg=>{
   });
 }).catch(()=>{document.getElementById("kits").textContent="Supply lists are unavailable right now.";});
 </script>
+<script src="/assets/js/shoplinks.js?v=4" defer></script>
 </body>
 </html>
