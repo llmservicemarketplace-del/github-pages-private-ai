@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T22:36:10+00:00",
+  "updated_at": "2026-12-10T01:43:26+00:00",
   "leads": [
     {
       "id": "case-a64edc73c157744a",
@@ -352,23 +352,6 @@
       "verification_error": "Source robots access unavailable"
     },
     {
-      "id": "case-a3a909d7c303e1e5",
-      "title": "Ford Transit Trail",
-      "type": "settlement",
-      "official_url": "https://www.fordtransittrailsettlement.com/",
-      "source_url": "https://www.fordtransittrailsettlement.com/",
-      "discovered_from": "classaction",
-      "states": [
-        "UNKNOWN"
-      ],
-      "receipt_required": null,
-      "notice_id_required": null,
-      "availability": "needs_review",
-      "review_status": "needs_review",
-      "deadline_date": "2027-01-15",
-      "verification_error": "Source robots access unavailable"
-    },
-    {
       "id": "case-7e5c1610281d8eca",
       "title": "Blue Ridge Rural Water Company - Data Breach",
       "type": "settlement",
@@ -420,23 +403,6 @@
       "verification_error": "Source robots access unavailable"
     },
     {
-      "id": "case-f9009f67d654a813",
-      "title": "Costa Sunglasses (Florida)",
-      "type": "settlement",
-      "official_url": "https://costasunglasslitigation.com/",
-      "source_url": "https://costasunglasslitigation.com/",
-      "discovered_from": "classaction",
-      "states": [
-        "UNKNOWN"
-      ],
-      "receipt_required": null,
-      "notice_id_required": null,
-      "availability": "needs_review",
-      "review_status": "needs_review",
-      "deadline_date": "2027-01-11",
-      "verification_error": "Source robots access unavailable"
-    },
-    {
       "id": "case-4c545410b52c6ae5",
       "title": "Hampton Regional Medical Center - Data Breach",
       "type": "settlement",
@@ -451,23 +417,6 @@
       "availability": "needs_review",
       "review_status": "needs_review",
       "deadline_date": "2027-01-11",
-      "verification_error": "Source robots access unavailable"
-    },
-    {
-      "id": "case-a5634cd99866612a",
-      "title": "Washington Gastroenterology - Data Breach",
-      "type": "settlement",
-      "official_url": "https://wagastrodataincidentsettlement.com/",
-      "source_url": "https://wagastrodataincidentsettlement.com/",
-      "discovered_from": "classaction",
-      "states": [
-        "UNKNOWN"
-      ],
-      "receipt_required": null,
-      "notice_id_required": null,
-      "availability": "needs_review",
-      "review_status": "needs_review",
-      "deadline_date": "2027-01-10",
       "verification_error": "Source robots access unavailable"
     },
     {
@@ -803,8 +752,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-23",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-23"
     },
     {
       "id": "case-cfc46e654d2fff18",
@@ -1006,7 +954,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-18",
+      "deadline_date": "2026-12-24",
       "verification_error": "Source robots access unavailable"
     },
     {
@@ -1060,23 +1008,6 @@
       "verification_error": "Source robots access unavailable"
     },
     {
-      "id": "case-ab729ee719a38db8",
-      "title": "Service Spot - Parking Reservation Fees (California)",
-      "type": "settlement",
-      "official_url": "https://servicespotsettlement.com/",
-      "source_url": "https://servicespotsettlement.com/",
-      "discovered_from": "classaction",
-      "states": [
-        "UNKNOWN"
-      ],
-      "receipt_required": null,
-      "notice_id_required": null,
-      "availability": "needs_review",
-      "review_status": "needs_review",
-      "deadline_date": "2026-12-17",
-      "verification_error": "Source robots access unavailable"
-    },
-    {
       "id": "case-eb175640955954d2",
       "title": "Toyota - Airbag Control Units",
       "type": "settlement",
@@ -1090,7 +1021,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-16",
+      "deadline_date": "2028-12-11",
       "verification_error": "Source robots access unavailable"
     },
     {
@@ -1292,8 +1223,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-09",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-09"
     },
     {
       "id": "case-438e50c2856100b3",
@@ -1309,8 +1239,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-09",
-      "verification_error": "HTTP Error 403: Forbidden"
+      "deadline_date": "2026-12-09"
     },
     {
       "id": "case-599e0fe4b3d3a7bd",
@@ -2530,7 +2459,7 @@
     },
     {
       "id": "case-fe24a6a6e691a644",
-      "title": "Florence Bank $390,881 Overdraft & NSF Fee Settlement Automatic payment · no claim form · retry NSF and debit card overdraft fees (Apr 2018 – Feb 2024) Automatic Dec 15, 2026 7 days left",
+      "title": "Florence Bank $390,881 Overdraft & NSF Fee Settlement Automatic payment · no claim form · retry NSF and debit card overdraft fees (Apr 2018 – Feb 2024) Automatic Dec 15, 2026 6 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/overdraft-fees/florence-bank-overdraft-nsf-fee-settlement.php",
       "source_url": "https://openclassactions.com/settlements/overdraft-fees/florence-bank-overdraft-nsf-fee-settlement.php",
@@ -2545,7 +2474,7 @@
     },
     {
       "id": "case-69666a095ec5e894",
-      "title": "$500K Service Spot Parking Reservation Fee California Class Action Settlement Proof / ID Dec 17, 2026 9 days left",
+      "title": "$500K Service Spot Parking Reservation Fee California Class Action Settlement Proof / ID Dec 17, 2026 8 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/service-spot-parking-reservation-fees-california-class-action-settlement.php",
       "source_url": "https://openclassactions.com/settlements/service-spot-parking-reservation-fees-california-class-action-settlement.php",
@@ -2560,7 +2489,7 @@
     },
     {
       "id": "case-e189fb45ed253824",
-      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 23 days left",
+      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 22 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
       "source_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
@@ -3055,7 +2984,7 @@
     },
     {
       "id": "case-79ad906c157cc9f2",
-      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 21 days left · Data breach & privacy",
+      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 19 days left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/goodrx-privacy",
       "source_url": "https://claimmy.org/settlements/goodrx-privacy",
@@ -3070,7 +2999,7 @@
     },
     {
       "id": "case-a62e3d80203135b5",
-      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 28 days left · Retail & ecommerce",
+      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 26 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
       "source_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
@@ -3175,7 +3104,7 @@
     },
     {
       "id": "case-386734c54bae44f7",
-      "title": "ParkOn & CheapAirportParking fees (California) Share of $500K No proof Closes Dec 17 · 9 days left · Retail & ecommerce",
+      "title": "ParkOn & CheapAirportParking fees (California) Share of $500K No proof Closes Dec 17 · 7 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/parkon-reservation-fees",
       "source_url": "https://claimmy.org/settlements/parkon-reservation-fees",
@@ -3190,7 +3119,7 @@
     },
     {
       "id": "case-c1d9368ff7558dc9",
-      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 16 days left · Data breach & privacy",
+      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 14 days left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/coast-dental-texts",
       "source_url": "https://claimmy.org/settlements/coast-dental-texts",
@@ -3205,7 +3134,7 @@
     },
     {
       "id": "case-687e4a1db1e00fa5",
-      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 27 days left · Tech & social",
+      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 25 days left · Tech & social",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/high-5-games-washington",
       "source_url": "https://claimmy.org/settlements/high-5-games-washington",
@@ -6346,23 +6275,6 @@
       "verification_error": "Source robots access unavailable"
     },
     {
-      "id": "case-b2d34e325b5fec24",
-      "title": "MultiCare Health System - Spine Surgery",
-      "type": "settlement",
-      "official_url": "https://multicarespinesettlement.com/",
-      "source_url": "https://multicarespinesettlement.com/",
-      "discovered_from": "classaction",
-      "states": [
-        "UNKNOWN"
-      ],
-      "receipt_required": null,
-      "notice_id_required": null,
-      "availability": "needs_review",
-      "review_status": "needs_review",
-      "deadline_date": "2027-01-04",
-      "verification_error": "Source robots access unavailable"
-    },
-    {
       "id": "case-a4f3701fa86a8183",
       "title": "Sirva Relocation - Data Breach",
       "type": "settlement",
@@ -6472,23 +6384,6 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review"
-    },
-    {
-      "id": "case-adb1e98156d6b2e6",
-      "title": "Meridian Security Insurance - Structural Loss Claims (Texas)",
-      "type": "settlement",
-      "official_url": "https://meridiandepreciationsettlement.com/",
-      "source_url": "https://meridiandepreciationsettlement.com/",
-      "discovered_from": "classaction",
-      "states": [
-        "UNKNOWN"
-      ],
-      "receipt_required": null,
-      "notice_id_required": null,
-      "availability": "needs_review",
-      "review_status": "needs_review",
-      "deadline_date": "2027-03-17",
-      "verification_error": "Source robots access unavailable"
     },
     {
       "id": "case-b0ccc7742dbc2f70",
@@ -7091,8 +6986,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2028-03-28",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2028-03-28"
     },
     {
       "id": "case-7080aff3ae3a082d",
@@ -7290,6 +7184,307 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review"
+    },
+    {
+      "id": "case-8ad265b02def59ee",
+      "title": "Providence Homeowners Association",
+      "type": "settlement",
+      "official_url": "https://www.providencehoasettlement.com/",
+      "source_url": "https://www.providencehoasettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-11-12"
+    },
+    {
+      "id": "case-a93c4999b4cb0864",
+      "title": "Family Dollar - Listed Prices (FTC)",
+      "type": "settlement",
+      "official_url": "https://www.fdpricingsettlement.com/",
+      "source_url": "https://www.fdpricingsettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-05-31",
+      "verification_error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "case-fc1d59dc8fb99024",
+      "title": "Chi-Chi’s Margarita Malt Beverages",
+      "type": "settlement",
+      "official_url": "https://maltbeveragemargaritasettlement.com/",
+      "source_url": "https://maltbeveragemargaritasettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-05-12",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-aa487c07ccaa6c31",
+      "title": "Colibri Group - Data Privacy",
+      "type": "settlement",
+      "official_url": "https://cgvppaclassactionsettlement.com/",
+      "source_url": "https://cgvppaclassactionsettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-03-12",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-75f6b0d9c55fe666",
+      "title": "Heritage Holdings LP - Data Breach",
+      "type": "settlement",
+      "official_url": "https://hhdatasettlement.com/",
+      "source_url": "https://hhdatasettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-16",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-f3ed68ad5c3355d6",
+      "title": "Gunton Corporation - Unwanted Calls, Texts",
+      "type": "settlement",
+      "official_url": "https://gccontractortcpasettlement.com/",
+      "source_url": "https://gccontractortcpasettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-04",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-d9e4b4afef70a1ea",
+      "title": "Quatrro Business Support Services - Data Breach",
+      "type": "settlement",
+      "official_url": "https://quatrrodatasettlement.com/",
+      "source_url": "https://quatrrodatasettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-03",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-4fb732aac29ad6ff",
+      "title": "Bigfork Valley Hospital - Data Breach",
+      "type": "settlement",
+      "official_url": "https://bigforkvalleydatasettlement.com/",
+      "source_url": "https://bigforkvalleydatasettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-01",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-5e1de5a504b383e0",
+      "title": "Spokeo Name Search",
+      "type": "settlement",
+      "official_url": "https://www.namesearchclassaction.com/",
+      "source_url": "https://www.namesearchclassaction.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-01",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-651a74965b8cf834",
+      "title": "Consolidated Edison Company of New York - Employee Wages",
+      "type": "settlement",
+      "official_url": "https://griffinflaggerssettlement.com/",
+      "source_url": "https://griffinflaggerssettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-01-25",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-d16dd66a2c013755",
+      "title": "Ansys - Job Postings (Washington)",
+      "type": "settlement",
+      "official_url": "https://www.epoasettlementainc.com/",
+      "source_url": "https://www.epoasettlementainc.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-01-25",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-5c3786f8cafa1529",
+      "title": "Steelblock - Security Deposits (Florida)",
+      "type": "settlement",
+      "official_url": "https://www.steelblocksettlement.com/",
+      "source_url": "https://www.steelblocksettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-01-16"
+    },
+    {
+      "id": "case-83e1a508742dc666",
+      "title": "San Francisco - Civil Service Discrimination Claims",
+      "type": "settlement",
+      "official_url": "https://ccsfsettlement.com/",
+      "source_url": "https://ccsfsettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-01-14",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-dd2998c200e0fe4d",
+      "title": "Gofo - Biometric Privacy (Illinois)",
+      "type": "settlement",
+      "official_url": "https://www.gofobiometricprivacylawsuit.com/",
+      "source_url": "https://www.gofobiometricprivacylawsuit.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-01-14"
+    },
+    {
+      "id": "case-1504d66c30124033",
+      "title": "Legacy Professionals - Data Breach",
+      "type": "settlement",
+      "official_url": "https://www.lpdataincident.com/",
+      "source_url": "https://www.lpdataincident.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-01-12",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-d51ca1feb0d446f3",
+      "title": "RWJ Barnabas Health - Employee Wages",
+      "type": "settlement",
+      "official_url": "https://www.rwjpayrollpracticesettlement.com/",
+      "source_url": "https://www.rwjpayrollpracticesettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-01-11"
+    },
+    {
+      "id": "case-1b521c7b19f9da2d",
+      "title": "Paxon Energy & Infrastructure Services - Employee Wages",
+      "type": "settlement",
+      "official_url": "https://paxonenergysettlement.com/",
+      "source_url": "https://paxonenergysettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-01-04",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-a7f3870498cbf4f6",
+      "title": "National Bath Systems - Data Breach",
+      "type": "settlement",
+      "official_url": "https://www.nbssettlement.com/",
+      "source_url": "https://www.nbssettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2026-12-09"
     }
   ]
 }
