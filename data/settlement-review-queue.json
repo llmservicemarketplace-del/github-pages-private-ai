@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T01:43:26+00:00",
+  "updated_at": "2026-12-11T04:38:57+00:00",
   "leads": [
     {
       "id": "case-a64edc73c157744a",
@@ -501,7 +501,8 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-31"
+      "deadline_date": "2026-12-31",
+      "verification_error": "HTTP Error 500: Internal Server Error"
     },
     {
       "id": "case-ffa74b371f50c059",
@@ -702,7 +703,8 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-26"
+      "deadline_date": "2026-12-26",
+      "verification_error": "HTTP Error 500: Internal Server Error"
     },
     {
       "id": "case-2606c1c2ead9398d",
@@ -988,7 +990,8 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-17"
+      "deadline_date": "2026-12-17",
+      "verification_error": "HTTP Error 500: Internal Server Error"
     },
     {
       "id": "case-c77e0222c66c9da4",
@@ -1206,8 +1209,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-10",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-10"
     },
     {
       "id": "case-6ec98596d7a12456",
@@ -2459,7 +2461,7 @@
     },
     {
       "id": "case-fe24a6a6e691a644",
-      "title": "Florence Bank $390,881 Overdraft & NSF Fee Settlement Automatic payment · no claim form · retry NSF and debit card overdraft fees (Apr 2018 – Feb 2024) Automatic Dec 15, 2026 6 days left",
+      "title": "Florence Bank $390,881 Overdraft & NSF Fee Settlement Automatic payment · no claim form · retry NSF and debit card overdraft fees (Apr 2018 – Feb 2024) Automatic Dec 15, 2026 5 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/overdraft-fees/florence-bank-overdraft-nsf-fee-settlement.php",
       "source_url": "https://openclassactions.com/settlements/overdraft-fees/florence-bank-overdraft-nsf-fee-settlement.php",
@@ -2474,7 +2476,7 @@
     },
     {
       "id": "case-69666a095ec5e894",
-      "title": "$500K Service Spot Parking Reservation Fee California Class Action Settlement Proof / ID Dec 17, 2026 8 days left",
+      "title": "$500K Service Spot Parking Reservation Fee California Class Action Settlement Proof / ID Dec 17, 2026 7 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/service-spot-parking-reservation-fees-california-class-action-settlement.php",
       "source_url": "https://openclassactions.com/settlements/service-spot-parking-reservation-fees-california-class-action-settlement.php",
@@ -2489,7 +2491,7 @@
     },
     {
       "id": "case-e189fb45ed253824",
-      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 22 days left",
+      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 21 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
       "source_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
@@ -2984,7 +2986,7 @@
     },
     {
       "id": "case-79ad906c157cc9f2",
-      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 19 days left · Data breach & privacy",
+      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 18 days left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/goodrx-privacy",
       "source_url": "https://claimmy.org/settlements/goodrx-privacy",
@@ -2999,7 +3001,7 @@
     },
     {
       "id": "case-a62e3d80203135b5",
-      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 26 days left · Retail & ecommerce",
+      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 25 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
       "source_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
@@ -3104,7 +3106,7 @@
     },
     {
       "id": "case-386734c54bae44f7",
-      "title": "ParkOn & CheapAirportParking fees (California) Share of $500K No proof Closes Dec 17 · 7 days left · Retail & ecommerce",
+      "title": "ParkOn & CheapAirportParking fees (California) Share of $500K No proof Closes Dec 17 · 6 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/parkon-reservation-fees",
       "source_url": "https://claimmy.org/settlements/parkon-reservation-fees",
@@ -3119,7 +3121,7 @@
     },
     {
       "id": "case-c1d9368ff7558dc9",
-      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 14 days left · Data breach & privacy",
+      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 13 days left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/coast-dental-texts",
       "source_url": "https://claimmy.org/settlements/coast-dental-texts",
@@ -3134,7 +3136,7 @@
     },
     {
       "id": "case-687e4a1db1e00fa5",
-      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 25 days left · Tech & social",
+      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 24 days left · Tech & social",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/high-5-games-washington",
       "source_url": "https://claimmy.org/settlements/high-5-games-washington",
@@ -7199,7 +7201,8 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2027-11-12"
+      "deadline_date": "2027-11-12",
+      "verification_error": "HTTP Error 500: Internal Server Error"
     },
     {
       "id": "case-a93c4999b4cb0864",
@@ -7385,7 +7388,8 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2027-01-16"
+      "deadline_date": "2027-01-16",
+      "verification_error": "HTTP Error 500: Internal Server Error"
     },
     {
       "id": "case-83e1a508742dc666",
