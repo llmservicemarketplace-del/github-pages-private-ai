@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:29:26+00:00",
+  "updated_at": "2026-12-13T03:10:50+00:00",
   "leads": [
     {
       "id": "case-a64edc73c157744a",
@@ -1156,8 +1156,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-12",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-12"
     },
     {
       "id": "case-82572e9c2d20e44a",
@@ -2457,7 +2456,7 @@
     },
     {
       "id": "case-fe24a6a6e691a644",
-      "title": "Florence Bank $390,881 Overdraft & NSF Fee Settlement Automatic payment · no claim form · retry NSF and debit card overdraft fees (Apr 2018 – Feb 2024) Automatic Dec 15, 2026 4 days left",
+      "title": "Florence Bank $390,881 Overdraft & NSF Fee Settlement Automatic payment · no claim form · retry NSF and debit card overdraft fees (Apr 2018 – Feb 2024) Automatic Dec 15, 2026 3 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/overdraft-fees/florence-bank-overdraft-nsf-fee-settlement.php",
       "source_url": "https://openclassactions.com/settlements/overdraft-fees/florence-bank-overdraft-nsf-fee-settlement.php",
@@ -2472,7 +2471,7 @@
     },
     {
       "id": "case-69666a095ec5e894",
-      "title": "$500K Service Spot Parking Reservation Fee California Class Action Settlement Proof / ID Dec 17, 2026 6 days left",
+      "title": "$500K Service Spot Parking Reservation Fee California Class Action Settlement Proof / ID Dec 17, 2026 5 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/service-spot-parking-reservation-fees-california-class-action-settlement.php",
       "source_url": "https://openclassactions.com/settlements/service-spot-parking-reservation-fees-california-class-action-settlement.php",
@@ -2487,7 +2486,7 @@
     },
     {
       "id": "case-e189fb45ed253824",
-      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 20 days left",
+      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 19 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
       "source_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
@@ -2982,7 +2981,7 @@
     },
     {
       "id": "case-79ad906c157cc9f2",
-      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 17 days left · Data breach & privacy",
+      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 16 days left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/goodrx-privacy",
       "source_url": "https://claimmy.org/settlements/goodrx-privacy",
@@ -2997,7 +2996,7 @@
     },
     {
       "id": "case-a62e3d80203135b5",
-      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 24 days left · Retail & ecommerce",
+      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 23 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
       "source_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
@@ -3042,7 +3041,7 @@
     },
     {
       "id": "case-a0287fd83caa05d9",
-      "title": "Costa sunglasses (Florida) Share of $6.375M No proof Closes Jan 11 · 30 days left · Retail & ecommerce",
+      "title": "Costa sunglasses (Florida) Share of $6.375M No proof Closes Jan 11 · 29 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/costa-sunglasses-florida",
       "source_url": "https://claimmy.org/settlements/costa-sunglasses-florida",
@@ -3102,7 +3101,7 @@
     },
     {
       "id": "case-386734c54bae44f7",
-      "title": "ParkOn & CheapAirportParking fees (California) Share of $500K No proof Closes Dec 17 · 5 days left · Retail & ecommerce",
+      "title": "ParkOn & CheapAirportParking fees (California) Share of $500K No proof Closes Dec 17 · 4 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/parkon-reservation-fees",
       "source_url": "https://claimmy.org/settlements/parkon-reservation-fees",
@@ -3117,7 +3116,7 @@
     },
     {
       "id": "case-c1d9368ff7558dc9",
-      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 12 days left · Data breach & privacy",
+      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 11 days left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/coast-dental-texts",
       "source_url": "https://claimmy.org/settlements/coast-dental-texts",
@@ -3132,7 +3131,7 @@
     },
     {
       "id": "case-687e4a1db1e00fa5",
-      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 23 days left · Tech & social",
+      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 22 days left · Tech & social",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/high-5-games-washington",
       "source_url": "https://claimmy.org/settlements/high-5-games-washington",
