@@ -5,7 +5,7 @@
       "name": "Federal Trade Commission refund programs",
       "kind": "ftc",
       "url": "https://www.ftc.gov/enforcement/refunds",
-      "last_checked": "2026-12-13T03:10:37+00:00",
+      "last_checked": "2026-12-14T02:40:05+00:00",
       "status": "checked",
       "leads_found": 76
     },
@@ -14,7 +14,7 @@
       "name": "ClassAction.org settlement directory",
       "kind": "classaction",
       "url": "https://www.classaction.org/settlements",
-      "last_checked": "2026-12-13T03:10:40+00:00",
+      "last_checked": "2026-12-14T02:40:09+00:00",
       "status": "checked",
       "leads_found": 308
     },
@@ -24,7 +24,7 @@
       "kind": "directory",
       "url": "https://openclassactions.com/settlements.php",
       "path_pattern": "/settlements/|/news/",
-      "last_checked": "2026-12-13T03:10:41+00:00",
+      "last_checked": "2026-12-14T02:40:10+00:00",
       "status": "checked",
       "leads_found": 19
     },
@@ -34,7 +34,7 @@
       "kind": "directory",
       "url": "https://openclassactions.com/no-proof-class-action-settlements.php",
       "path_pattern": "/settlements/|/news/",
-      "last_checked": "2026-12-13T03:10:41+00:00",
+      "last_checked": "2026-12-14T02:40:10+00:00",
       "status": "checked",
       "leads_found": 4
     },
@@ -55,7 +55,7 @@
       "kind": "directory",
       "url": "https://claimmy.org/settlements/no-proof",
       "path_pattern": "settlement",
-      "last_checked": "2026-12-13T03:10:42+00:00",
+      "last_checked": "2026-12-14T02:40:11+00:00",
       "status": "checked",
       "leads_found": 17
     },
@@ -64,7 +64,7 @@
       "name": "CFPB payments to harmed consumers",
       "kind": "cfpb",
       "url": "https://www.consumerfinance.gov/enforcement/payments-harmed-consumers/payments-by-case/",
-      "last_checked": "2026-12-13T03:10:43+00:00",
+      "last_checked": "2026-12-14T02:40:12+00:00",
       "status": "checked",
       "leads_found": 32
     },
@@ -73,7 +73,7 @@
       "name": "DOJ remission and restitution",
       "kind": "government",
       "url": "https://www.justice.gov/criminal-mlars/remission",
-      "last_checked": "2026-12-13T03:10:43+00:00",
+      "last_checked": "2026-12-14T02:40:12+00:00",
       "status": "checked",
       "leads_found": 9
     },
@@ -82,10 +82,10 @@
       "name": "SEC distributions to harmed investors",
       "kind": "government",
       "url": "https://www.sec.gov/enforcement-litigation/distributions-harmed-investors",
-      "last_checked": "2026-12-13T03:10:44+00:00",
+      "last_checked": "2026-12-14T02:40:12+00:00",
       "status": "checked",
       "leads_found": 161
     }
   ],
-  "updated_at": "2026-12-13T03:10:50+00:00"
+  "updated_at": "2026-12-14T02:40:18+00:00"
 }
