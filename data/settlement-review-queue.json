@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:54:54+00:00",
+  "updated_at": "2026-12-16T05:13:03+00:00",
   "leads": [
     {
       "id": "case-a64edc73c157744a",
@@ -501,7 +501,8 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-31"
+      "deadline_date": "2026-12-31",
+      "verification_error": "Source robots access unavailable"
     },
     {
       "id": "case-ffa74b371f50c059",
@@ -1038,8 +1039,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-15",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-15"
     },
     {
       "id": "case-329eab7e43eee872",
@@ -1055,8 +1055,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-15",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-15"
     },
     {
       "id": "case-a041ef0b7dfceaab",
@@ -2977,7 +2976,7 @@
     },
     {
       "id": "case-79ad906c157cc9f2",
-      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 14 days left · Data breach & privacy",
+      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 13 days left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/goodrx-privacy",
       "source_url": "https://claimmy.org/settlements/goodrx-privacy",
@@ -2992,7 +2991,7 @@
     },
     {
       "id": "case-a62e3d80203135b5",
-      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 21 days left · Retail & ecommerce",
+      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 20 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
       "source_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
@@ -3037,7 +3036,7 @@
     },
     {
       "id": "case-a0287fd83caa05d9",
-      "title": "Costa sunglasses (Florida) Share of $6.375M No proof Closes Jan 11 · 27 days left · Retail & ecommerce",
+      "title": "Costa sunglasses (Florida) Share of $6.375M No proof Closes Jan 11 · 26 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/costa-sunglasses-florida",
       "source_url": "https://claimmy.org/settlements/costa-sunglasses-florida",
@@ -3097,7 +3096,7 @@
     },
     {
       "id": "case-386734c54bae44f7",
-      "title": "ParkOn & CheapAirportParking fees (California) Share of $500K No proof Closes Dec 17 · 2 days left · Retail & ecommerce",
+      "title": "ParkOn & CheapAirportParking fees (California) Share of $500K No proof Closes Dec 17 · 1 day left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/parkon-reservation-fees",
       "source_url": "https://claimmy.org/settlements/parkon-reservation-fees",
@@ -3112,7 +3111,7 @@
     },
     {
       "id": "case-c1d9368ff7558dc9",
-      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 9 days left · Data breach & privacy",
+      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 8 days left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/coast-dental-texts",
       "source_url": "https://claimmy.org/settlements/coast-dental-texts",
@@ -3127,7 +3126,7 @@
     },
     {
       "id": "case-687e4a1db1e00fa5",
-      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 20 days left · Tech & social",
+      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 19 days left · Tech & social",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/high-5-games-washington",
       "source_url": "https://claimmy.org/settlements/high-5-games-washington",
@@ -7478,6 +7477,140 @@
       "availability": "needs_review",
       "review_status": "needs_review",
       "deadline_date": "2026-12-09"
+    },
+    {
+      "id": "case-c70a58491b0dda50",
+      "title": "Turtle Island Foods - Tofurky",
+      "type": "settlement",
+      "official_url": "https://www.turtleislandfoodssettlement.com/",
+      "source_url": "https://www.turtleislandfoodssettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-03-12",
+      "verification_error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "case-b8841ae4ac4f3cab",
+      "title": "North Memorial Health - Data Privacy",
+      "type": "settlement",
+      "official_url": "https://northmemorialsettlement.com/",
+      "source_url": "https://northmemorialsettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-10",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-f2f5d461c2e08460",
+      "title": "Millcreek Pediatrics - Data Breach",
+      "type": "settlement",
+      "official_url": "https://millcreekdatasettlement.com/",
+      "source_url": "https://millcreekdatasettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-08",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-8b8f4aca7f9c1f46",
+      "title": "Central Falls Detention Facility Corporation - Data Breach",
+      "type": "settlement",
+      "official_url": "https://www.detentionfacilitysettlement.com/",
+      "source_url": "https://www.detentionfacilitysettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-05",
+      "verification_error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "case-8303492d0f8194b3",
+      "title": "The Visiting Nurse Association of Texas - Data Breach",
+      "type": "settlement",
+      "official_url": "https://www.vnaoftexasdatasettlement.com/",
+      "source_url": "https://www.vnaoftexasdatasettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-01"
+    },
+    {
+      "id": "case-4adb701d77bc9e3e",
+      "title": "DISA Global Solutions - Data Breach",
+      "type": "settlement",
+      "official_url": "https://www.disasettlement.com/",
+      "source_url": "https://www.disasettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-01-25"
+    },
+    {
+      "id": "case-fed4a1ef53050cc2",
+      "title": "Surge Labs - Employee Wages",
+      "type": "settlement",
+      "official_url": "https://cavalierdatechsettlement.com/",
+      "source_url": "https://cavalierdatechsettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-01-23",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-be84c78a5738b2f8",
+      "title": "Mariner Finance Loans (Tennessee)",
+      "type": "settlement",
+      "official_url": "https://www.tennesseemarinerrestitution.com/",
+      "source_url": "https://www.tennesseemarinerrestitution.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2026-12-30",
+      "verification_error": "Source robots access unavailable"
     }
   ]
 }
