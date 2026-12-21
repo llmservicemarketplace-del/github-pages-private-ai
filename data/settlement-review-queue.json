@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:13:03+00:00",
+  "updated_at": "2026-12-21T20:27:50+00:00",
   "leads": [
     {
       "id": "case-a64edc73c157744a",
@@ -98,7 +98,8 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2027-03-26"
+      "deadline_date": "2027-03-26",
+      "verification_error": "Source robots access unavailable"
     },
     {
       "id": "case-365b5340e714eb76",
@@ -703,7 +704,8 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-26"
+      "deadline_date": "2026-12-26",
+      "verification_error": "Source robots access unavailable"
     },
     {
       "id": "case-2606c1c2ead9398d",
@@ -905,7 +907,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-21",
+      "deadline_date": "2026-12-28",
       "verification_error": "Source robots access unavailable"
     },
     {
@@ -2481,7 +2483,7 @@
     },
     {
       "id": "case-e189fb45ed253824",
-      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 16 days left",
+      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 10 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
       "source_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
@@ -2976,7 +2978,7 @@
     },
     {
       "id": "case-79ad906c157cc9f2",
-      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 13 days left · Data breach & privacy",
+      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 8 days left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/goodrx-privacy",
       "source_url": "https://claimmy.org/settlements/goodrx-privacy",
@@ -2991,7 +2993,7 @@
     },
     {
       "id": "case-a62e3d80203135b5",
-      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 20 days left · Retail & ecommerce",
+      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 15 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
       "source_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
@@ -3036,7 +3038,7 @@
     },
     {
       "id": "case-a0287fd83caa05d9",
-      "title": "Costa sunglasses (Florida) Share of $6.375M No proof Closes Jan 11 · 26 days left · Retail & ecommerce",
+      "title": "Costa sunglasses (Florida) Share of $6.375M No proof Closes Jan 11 · 21 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/costa-sunglasses-florida",
       "source_url": "https://claimmy.org/settlements/costa-sunglasses-florida",
@@ -3111,7 +3113,7 @@
     },
     {
       "id": "case-c1d9368ff7558dc9",
-      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 8 days left · Data breach & privacy",
+      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 3 days left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/coast-dental-texts",
       "source_url": "https://claimmy.org/settlements/coast-dental-texts",
@@ -3126,7 +3128,7 @@
     },
     {
       "id": "case-687e4a1db1e00fa5",
-      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 19 days left · Tech & social",
+      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 14 days left · Tech & social",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/high-5-games-washington",
       "source_url": "https://claimmy.org/settlements/high-5-games-washington",
@@ -7149,7 +7151,7 @@
     },
     {
       "id": "case-77a4aeeaa1292fb7",
-      "title": "Denny’s New York $440K Unpaid Wages Settlement Unpaid long-workday wages for eligible employees of the Top Line and Reveille Denny’s franchises. Proof / ID Jan 31, 2027",
+      "title": "Denny’s New York $440K Unpaid Wages Settlement Unpaid long-workday wages for eligible employees of the Top Line and Reveille Denny’s franchises. Proof / ID Jan 31, 2027 41 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/dennys-new-york-unpaid-wages-settlement.php",
       "source_url": "https://openclassactions.com/settlements/dennys-new-york-unpaid-wages-settlement.php",
@@ -7191,7 +7193,8 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2027-11-12"
+      "deadline_date": "2027-11-12",
+      "verification_error": "Source robots access unavailable"
     },
     {
       "id": "case-a93c4999b4cb0864",
@@ -7377,7 +7380,8 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2027-01-16"
+      "deadline_date": "2027-01-16",
+      "verification_error": "Source robots access unavailable"
     },
     {
       "id": "case-83e1a508742dc666",
@@ -7410,7 +7414,8 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2027-01-14"
+      "deadline_date": "2027-01-14",
+      "verification_error": "Source robots access unavailable"
     },
     {
       "id": "case-1504d66c30124033",
@@ -7443,7 +7448,8 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2027-01-11"
+      "deadline_date": "2027-01-11",
+      "verification_error": "Source robots access unavailable"
     },
     {
       "id": "case-1b521c7b19f9da2d",
@@ -7580,7 +7586,7 @@
     },
     {
       "id": "case-fed4a1ef53050cc2",
-      "title": "Surge Labs - Employee Wages",
+      "title": "Surge Labs - Wages",
       "type": "settlement",
       "official_url": "https://cavalierdatechsettlement.com/",
       "source_url": "https://cavalierdatechsettlement.com/",
@@ -7611,6 +7617,238 @@
       "review_status": "needs_review",
       "deadline_date": "2026-12-30",
       "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-13fbb30b2276e9fa",
+      "title": "accessiBe Settlement",
+      "type": "ftc",
+      "official_url": "https://www.ftc.gov/enforcement/refunds/accessibe-settlement",
+      "source_url": "https://www.ftc.gov/enforcement/refunds/accessibe-settlement",
+      "discovered_from": "ftc",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-a90a02dd79876002",
+      "title": "Amazon Prime - DC Subscriptions",
+      "type": "settlement",
+      "official_url": "https://www.dcsubscriptionsettlement.com/",
+      "source_url": "https://www.dcsubscriptionsettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-05-20",
+      "verification_error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "case-65e6aeeedd2ab4b4",
+      "title": "Dovenmuehle Mortgage - Fees (California)",
+      "type": "settlement",
+      "official_url": "https://www.dmiphonefeesettlement.com/",
+      "source_url": "https://www.dmiphonefeesettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-03-25"
+    },
+    {
+      "id": "case-8df48928e287db57",
+      "title": "Aecon Group - Job Postings (Washington)",
+      "type": "settlement",
+      "official_url": "https://aeconepoasettlement.com/",
+      "source_url": "https://aeconepoasettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-16",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-cfd8078f91ef5349",
+      "title": "CNHI - Data Breach",
+      "type": "settlement",
+      "official_url": "https://cnhisettlement.com/",
+      "source_url": "https://cnhisettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-15",
+      "verification_error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "case-f72187027e52557e",
+      "title": "Greater Mental Health of New York - Data Breach",
+      "type": "settlement",
+      "official_url": "https://gmhnydatasettlement.com/",
+      "source_url": "https://gmhnydatasettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-15",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-fda7332345779fd3",
+      "title": "Krave Kratom",
+      "type": "settlement",
+      "official_url": "https://www.kravekratomsettlement.com/",
+      "source_url": "https://www.kravekratomsettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-12",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-381ef297f432d618",
+      "title": "OceanFirst Bank - Overdraft Fees",
+      "type": "settlement",
+      "official_url": "https://herbertfeessettlement.com/",
+      "source_url": "https://herbertfeessettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-12",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-7eb28e380fd65506",
+      "title": "Fried, Frank, Harris, Shriver & Jacobson - Data Breach",
+      "type": "settlement",
+      "official_url": "https://www.ffhsjsettlement.com/",
+      "source_url": "https://www.ffhsjsettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-10",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-95e2d426606fe4f9",
+      "title": "Gloria’s Restaurant - Employee Wages (Texas)",
+      "type": "settlement",
+      "official_url": "https://www.gloriasflsasettlement.com/",
+      "source_url": "https://www.gloriasflsasettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-05",
+      "verification_error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "case-c140cdc99a919082",
+      "title": "Student Loan Solutions",
+      "type": "settlement",
+      "official_url": "https://www.studentloansolutionsnysettlement.com/",
+      "source_url": "https://www.studentloansolutionsnysettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-02-02",
+      "verification_error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "case-c5a22d18bc32076e",
+      "title": "Multi-Craft Contractors - Employee Wages",
+      "type": "settlement",
+      "official_url": "https://multicraftsettlement.com/",
+      "source_url": "https://multicraftsettlement.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-01-27"
+    },
+    {
+      "id": "case-a29be42394b8d51e",
+      "title": "Ceva Contract Logistics - Job Postings (Washington)",
+      "type": "settlement",
+      "official_url": "https://epoasettlementcclui.com/",
+      "source_url": "https://epoasettlementcclui.com/",
+      "discovered_from": "classaction",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review",
+      "deadline_date": "2027-01-25",
+      "verification_error": "Source robots access unavailable"
+    },
+    {
+      "id": "case-dc8c9bbdfabf08f4",
+      "title": "SCANA $25M SEC Fair Fund (SCG) A share of a $25 million SEC Fair Fund for investors who bought SCANA (SCG) common stock between March 12, 2015 and September 26, 2017. Proof / ID Mar 30, 2027",
+      "type": "settlement",
+      "official_url": "https://openclassactions.com/settlements/securities/scana-sec-fair-fund.php",
+      "source_url": "https://openclassactions.com/settlements/securities/scana-sec-fair-fund.php",
+      "discovered_from": "openclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
     }
   ]
 }
