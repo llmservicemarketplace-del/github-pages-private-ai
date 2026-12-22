@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:27:50+00:00",
+  "updated_at": "2026-12-22T18:10:30+00:00",
   "leads": [
     {
       "id": "case-a64edc73c157744a",
@@ -98,8 +98,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2027-03-26",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2027-03-26"
     },
     {
       "id": "case-365b5340e714eb76",
@@ -805,8 +804,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-21",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-21"
     },
     {
       "id": "case-3174afa9f5de4630",
@@ -822,8 +820,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-21",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-21"
     },
     {
       "id": "case-dfb4b7e6accb2ad7",
@@ -839,8 +836,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-21",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-21"
     },
     {
       "id": "case-ed35124539d25399",
@@ -856,8 +852,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-21",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-21"
     },
     {
       "id": "case-e44cb6ce5ce21d22",
@@ -873,8 +868,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-21",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-21"
     },
     {
       "id": "case-9c9c0cbae585b7ab",
@@ -890,8 +884,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-21",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-21"
     },
     {
       "id": "case-fd96efca1a479227",
@@ -924,8 +917,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-21",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-21"
     },
     {
       "id": "case-ab832657599ae77b",
@@ -2483,7 +2475,7 @@
     },
     {
       "id": "case-e189fb45ed253824",
-      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 10 days left",
+      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 9 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
       "source_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
@@ -2978,7 +2970,7 @@
     },
     {
       "id": "case-79ad906c157cc9f2",
-      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 8 days left · Data breach & privacy",
+      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 7 days left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/goodrx-privacy",
       "source_url": "https://claimmy.org/settlements/goodrx-privacy",
@@ -2993,7 +2985,7 @@
     },
     {
       "id": "case-a62e3d80203135b5",
-      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 15 days left · Retail & ecommerce",
+      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 14 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
       "source_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
@@ -3038,7 +3030,7 @@
     },
     {
       "id": "case-a0287fd83caa05d9",
-      "title": "Costa sunglasses (Florida) Share of $6.375M No proof Closes Jan 11 · 21 days left · Retail & ecommerce",
+      "title": "Costa sunglasses (Florida) Share of $6.375M No proof Closes Jan 11 · 20 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/costa-sunglasses-florida",
       "source_url": "https://claimmy.org/settlements/costa-sunglasses-florida",
@@ -3113,7 +3105,7 @@
     },
     {
       "id": "case-c1d9368ff7558dc9",
-      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 3 days left · Data breach & privacy",
+      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 2 days left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/coast-dental-texts",
       "source_url": "https://claimmy.org/settlements/coast-dental-texts",
@@ -3128,7 +3120,7 @@
     },
     {
       "id": "case-687e4a1db1e00fa5",
-      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 14 days left · Tech & social",
+      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 13 days left · Tech & social",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/high-5-games-washington",
       "source_url": "https://claimmy.org/settlements/high-5-games-washington",
@@ -7131,8 +7123,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-21",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-21"
     },
     {
       "id": "case-2aa697b2f7d7b286",
@@ -7151,7 +7142,7 @@
     },
     {
       "id": "case-77a4aeeaa1292fb7",
-      "title": "Denny’s New York $440K Unpaid Wages Settlement Unpaid long-workday wages for eligible employees of the Top Line and Reveille Denny’s franchises. Proof / ID Jan 31, 2027 41 days left",
+      "title": "Denny’s New York $440K Unpaid Wages Settlement Unpaid long-workday wages for eligible employees of the Top Line and Reveille Denny’s franchises. Proof / ID Jan 31, 2027 40 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/dennys-new-york-unpaid-wages-settlement.php",
       "source_url": "https://openclassactions.com/settlements/dennys-new-york-unpaid-wages-settlement.php",
@@ -7414,8 +7405,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2027-01-14",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2027-01-14"
     },
     {
       "id": "case-1504d66c30124033",
@@ -7448,8 +7438,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2027-01-11",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2027-01-11"
     },
     {
       "id": "case-1b521c7b19f9da2d",
