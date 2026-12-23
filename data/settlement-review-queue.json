@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:10:30+00:00",
+  "updated_at": "2026-12-23T18:06:35+00:00",
   "leads": [
     {
       "id": "case-a64edc73c157744a",
@@ -770,8 +770,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-22",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-22"
     },
     {
       "id": "case-9c0dbbb7ebe681c4",
@@ -787,8 +786,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-22",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-22"
     },
     {
       "id": "case-cbb3507849071ac4",
@@ -2475,7 +2473,7 @@
     },
     {
       "id": "case-e189fb45ed253824",
-      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 9 days left",
+      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 8 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
       "source_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
@@ -2970,7 +2968,7 @@
     },
     {
       "id": "case-79ad906c157cc9f2",
-      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 7 days left · Data breach & privacy",
+      "title": "GoodRx privacy Equal share of $32M No proof Closes Dec 29 · 6 days left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/goodrx-privacy",
       "source_url": "https://claimmy.org/settlements/goodrx-privacy",
@@ -2985,7 +2983,7 @@
     },
     {
       "id": "case-a62e3d80203135b5",
-      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 14 days left · Retail & ecommerce",
+      "title": "SeatGeek ticket fees (Nevada) Share of $7.75M No proof Closes Jan 5 · 13 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
       "source_url": "https://claimmy.org/settlements/seatgeek-ticket-fees-nevada",
@@ -3030,7 +3028,7 @@
     },
     {
       "id": "case-a0287fd83caa05d9",
-      "title": "Costa sunglasses (Florida) Share of $6.375M No proof Closes Jan 11 · 20 days left · Retail & ecommerce",
+      "title": "Costa sunglasses (Florida) Share of $6.375M No proof Closes Jan 11 · 19 days left · Retail & ecommerce",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/costa-sunglasses-florida",
       "source_url": "https://claimmy.org/settlements/costa-sunglasses-florida",
@@ -3105,7 +3103,7 @@
     },
     {
       "id": "case-c1d9368ff7558dc9",
-      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 2 days left · Data breach & privacy",
+      "title": "Coast Dental appointment texts Up to $59 No proof Closes Dec 24 · 1 day left · Data breach & privacy",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/coast-dental-texts",
       "source_url": "https://claimmy.org/settlements/coast-dental-texts",
@@ -3120,7 +3118,7 @@
     },
     {
       "id": "case-687e4a1db1e00fa5",
-      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 13 days left · Tech & social",
+      "title": "High 5 Casino & High 5 Vegas coins (Washington) Share of the fund No proof Closes Jan 4 · 12 days left · Tech & social",
       "type": "settlement",
       "official_url": "https://claimmy.org/settlements/high-5-games-washington",
       "source_url": "https://claimmy.org/settlements/high-5-games-washington",
@@ -7106,8 +7104,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-22",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-22"
     },
     {
       "id": "case-6d0ea079f3890b38",
@@ -7142,7 +7139,7 @@
     },
     {
       "id": "case-77a4aeeaa1292fb7",
-      "title": "Denny’s New York $440K Unpaid Wages Settlement Unpaid long-workday wages for eligible employees of the Top Line and Reveille Denny’s franchises. Proof / ID Jan 31, 2027 40 days left",
+      "title": "Denny’s New York $440K Unpaid Wages Settlement Unpaid long-workday wages for eligible employees of the Top Line and Reveille Denny’s franchises. Proof / ID Jan 31, 2027 39 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/dennys-new-york-unpaid-wages-settlement.php",
       "source_url": "https://openclassactions.com/settlements/dennys-new-york-unpaid-wages-settlement.php",
@@ -7830,6 +7827,51 @@
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/securities/scana-sec-fair-fund.php",
       "source_url": "https://openclassactions.com/settlements/securities/scana-sec-fair-fund.php",
+      "discovered_from": "openclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-f8b78604ab0c474c",
+      "title": "Luminar $5.5M Stock Settlement (LAZR) A share of a proposed $5.5 million fund for people who bought Luminar (LAZR) stock from Feb. 28 through March 17, 2023 · no claim form yet Proof / ID —",
+      "type": "settlement",
+      "official_url": "https://openclassactions.com/settlements/securities/luminar-securities-class-action-settlement.php",
+      "source_url": "https://openclassactions.com/settlements/securities/luminar-securities-class-action-settlement.php",
+      "discovered_from": "openclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-bd89d1f5c3195098",
+      "title": "Nuna RAVA Car Seat Settlement Covers 600,000 People Terms not public yet for about 600,000 people with recalled Nuna RAVA car seats · no claim form yet Proof / ID —",
+      "type": "settlement",
+      "official_url": "https://openclassactions.com/settlements/nuna-rava-car-seat-class-action-settlement.php",
+      "source_url": "https://openclassactions.com/settlements/nuna-rava-car-seat-class-action-settlement.php",
+      "discovered_from": "openclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-97d4b4c1fea34a63",
+      "title": "American Express $180M Merchant Settlement (OptBlue) A share of a proposed $180 million fund for businesses that accept American Express through OptBlue · no claim form yet Proof / ID —",
+      "type": "settlement",
+      "official_url": "https://openclassactions.com/settlements/antitrust/american-express-merchants-180-million-optblue-class-action-settlement.php",
+      "source_url": "https://openclassactions.com/settlements/antitrust/american-express-merchants-180-million-optblue-class-action-settlement.php",
       "discovered_from": "openclassactions",
       "states": [
         "UNKNOWN"
