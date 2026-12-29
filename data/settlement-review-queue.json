@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:06:35+00:00",
+  "updated_at": "2026-12-29T19:04:35+00:00",
   "leads": [
     {
       "id": "case-a64edc73c157744a",
@@ -585,8 +585,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-28",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-28"
     },
     {
       "id": "case-13ef1bef6a02266d",
@@ -602,8 +601,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-28",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-28"
     },
     {
       "id": "case-ae6e039f2720fa9b",
@@ -619,8 +617,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-28",
-      "verification_error": "HTTP Error 403: Forbidden"
+      "deadline_date": "2026-12-28"
     },
     {
       "id": "case-65e9b2bebb948593",
@@ -636,8 +633,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-28",
-      "verification_error": "HTTP Error 403: Forbidden"
+      "deadline_date": "2026-12-28"
     },
     {
       "id": "case-41dedb376c01c293",
@@ -653,8 +649,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-28",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-28"
     },
     {
       "id": "case-b1eca4adb7c91235",
@@ -670,8 +665,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-28",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-28"
     },
     {
       "id": "case-df3e0d60aa6e4427",
@@ -703,8 +697,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-26",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-26"
     },
     {
       "id": "case-2606c1c2ead9398d",
@@ -720,8 +713,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-24",
-      "verification_error": "HTTP Error 403: Forbidden"
+      "deadline_date": "2026-12-24"
     },
     {
       "id": "case-c314fd986e567d86",
@@ -737,8 +729,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-24",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-24"
     },
     {
       "id": "case-a9cbe104e3e8a3e0",
@@ -898,8 +889,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-28",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-28"
     },
     {
       "id": "case-cd605a381ceea41a",
@@ -947,8 +937,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-24",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-24"
     },
     {
       "id": "case-ab1dc83508904e1c",
@@ -6289,8 +6278,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-28",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-28"
     },
     {
       "id": "case-d0b6806847fa7211",
@@ -6868,7 +6856,7 @@
     },
     {
       "id": "case-5fafcc40c29c9132",
-      "title": "Read more",
+      "title": "View all Latest News",
       "type": "settlement",
       "official_url": "https://topclassactions.com/category/lawsuit-settlements/lawsuit-news/",
       "source_url": "https://topclassactions.com/category/lawsuit-settlements/lawsuit-news/",
@@ -7873,6 +7861,321 @@
       "official_url": "https://openclassactions.com/settlements/antitrust/american-express-merchants-180-million-optblue-class-action-settlement.php",
       "source_url": "https://openclassactions.com/settlements/antitrust/american-express-merchants-180-million-optblue-class-action-settlement.php",
       "discovered_from": "openclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-28e96b55db1a7b0e",
+      "title": "Lawsuit Settlements",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/category/lawsuit-settlements/",
+      "source_url": "https://topclassactions.com/category/lawsuit-settlements/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-aa3ad4818148cf46",
+      "title": "No Proof of Purchase Required",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/category/lawsuit-settlements/no-proof-class-action-settlements/",
+      "source_url": "https://topclassactions.com/category/lawsuit-settlements/no-proof-class-action-settlements/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-75c2c441ac0ac337",
+      "title": "closed class action settlements",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/category/lawsuit-settlements/closed-settlements/",
+      "source_url": "https://topclassactions.com/category/lawsuit-settlements/closed-settlements/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-5d5afadecf4e2b82",
+      "title": "$15M Costco Washington unpaid wages class action settlement",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/15m-costco-washington-unpaid-wages-class-action-settlement/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/15m-costco-washington-unpaid-wages-class-action-settlement/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-881f566ca8c8c050",
+      "title": "$875K OceanFirst Bank overdraft fees class action settlement",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/875k-oceanfirst-bank-overdraft-fees-class-action-settlement/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/875k-oceanfirst-bank-overdraft-fees-class-action-settlement/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-e732aab29ed3f536",
+      "title": "$8.9M Krave kratom class action settlement",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/8-9m-krave-kratom-class-action-settlement/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/8-9m-krave-kratom-class-action-settlement/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-3ca39ccd8df0fb5a",
+      "title": "Baltimore Medical System data breach class action settlement",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/baltimore-medical-system-data-breach-class-action-settlement/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/baltimore-medical-system-data-breach-class-action-settlement/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-c10313490ec8d505",
+      "title": "View settlement details : Toyota RAV4, Lexus power cable class action settlement",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/toyota-rav4-lexus-power-cable-class-action-settlement/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/toyota-rav4-lexus-power-cable-class-action-settlement/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-ba355e6c245554e2",
+      "title": "View settlement details : $5M DISA Global Solutions data breach class action settlement",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/5m-disa-global-solutions-data-breach-class-action-settlement/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/5m-disa-global-solutions-data-breach-class-action-settlement/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-dd36e1e5e75acb8f",
+      "title": "View settlement details : $2.08M Quatrro data breach class action settlement",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2-08m-quatrro-data-breach-class-action-settlement/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2-08m-quatrro-data-breach-class-action-settlement/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-556bbcd854815d4f",
+      "title": "View settlement details : $1.2M healthcare billing company data breach class action settlement",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-healthcare-billing-company-data-breach-class-action-settlement/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-healthcare-billing-company-data-breach-class-action-settlement/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-f09ffa29593cbbed",
+      "title": "View settlement details : $10M Spokeo personal data class action settlement",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/10m-spokeo-personal-data-class-action-settlement/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/10m-spokeo-personal-data-class-action-settlement/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-5720e93a098e4cad",
+      "title": "View settlement details : $5.2M Gunton TCPA class action settlement",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-2m-gunton-tcpa-class-action-settlement/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-2m-gunton-tcpa-class-action-settlement/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-554830c20aa8ee07",
+      "title": "View settlement details : Honda, Denso fuel pump class action settlement",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/honda-denso-fuel-pump-class-action-settlement/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/honda-denso-fuel-pump-class-action-settlement/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-e093513342a086fb",
+      "title": "View settlement details : $74M Amgen securities class action settlement",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/74m-amgen-securities-class-action-settlement/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/74m-amgen-securities-class-action-settlement/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-b157c9842e25a052",
+      "title": "class action settlements with no proof of purchase required",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/category/lawsuit-settlements/no-proof-settlements/",
+      "source_url": "https://topclassactions.com/category/lawsuit-settlements/no-proof-settlements/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-110abb19ba34fc7c",
+      "title": "View all Latest Lawsuits to Join",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/category/lawsuit-settlements/investigations/",
+      "source_url": "https://topclassactions.com/category/lawsuit-settlements/investigations/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-25e10a62dc0f49c1",
+      "title": "Gambling addiction lawsuit: Did online sports betting lead to significant losses?",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/investigations/sports-betting-addiction-draftkings-fanduel/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/investigations/sports-betting-addiction-draftkings-fanduel/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-9b94c75dbb357151",
+      "title": "Spectrum lawsuit: Were you charged for unreturned equipment?",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/investigations/spectrum-unreturned-equipment-fees-class-action-lawsuit/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/investigations/spectrum-unreturned-equipment-fees-class-action-lawsuit/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-042faab75bba5609",
+      "title": "Paragard IUD lawsuit: Do you qualify to file a claim?",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/investigations/paragard-iud-lawsuit-investigation/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/investigations/paragard-iud-lawsuit-investigation/",
+      "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-5f600b0ffb8faf18",
+      "title": "Discord lawsuit: Were you or your child sexually exploited on the platform?",
+      "type": "settlement",
+      "official_url": "https://topclassactions.com/lawsuit-settlements/investigations/discord-sex-abuse-lawsuit/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/investigations/discord-sex-abuse-lawsuit/",
+      "discovered_from": "topclassactions",
       "states": [
         "UNKNOWN"
       ],
