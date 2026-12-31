@@ -5,7 +5,7 @@
       "name": "Federal Trade Commission refund programs",
       "kind": "ftc",
       "url": "https://www.ftc.gov/enforcement/refunds",
-      "last_checked": "2026-12-29T19:04:20+00:00",
+      "last_checked": "2026-12-31T19:00:35+00:00",
       "status": "checked",
       "leads_found": 76
     },
@@ -14,7 +14,7 @@
       "name": "ClassAction.org settlement directory",
       "kind": "classaction",
       "url": "https://www.classaction.org/settlements",
-      "last_checked": "2026-12-29T19:04:25+00:00",
+      "last_checked": "2026-12-31T19:00:40+00:00",
       "status": "checked",
       "leads_found": 320
     },
@@ -24,10 +24,9 @@
       "kind": "directory",
       "url": "https://openclassactions.com/settlements.php",
       "path_pattern": "/settlements/|/news/",
-      "last_checked": "2026-12-23T18:06:26+00:00",
-      "status": "unavailable",
-      "leads_found": 20,
-      "error": "HTTP Error 403: Forbidden"
+      "last_checked": "2026-12-31T19:00:41+00:00",
+      "status": "checked",
+      "leads_found": 25
     },
     {
       "id": "openclassactions-no-proof",
@@ -35,10 +34,9 @@
       "kind": "directory",
       "url": "https://openclassactions.com/no-proof-class-action-settlements.php",
       "path_pattern": "/settlements/|/news/",
-      "last_checked": "2026-12-23T18:06:26+00:00",
-      "status": "unavailable",
-      "leads_found": 4,
-      "error": "HTTP Error 403: Forbidden"
+      "last_checked": "2026-12-31T19:00:42+00:00",
+      "status": "checked",
+      "leads_found": 4
     },
     {
       "id": "topclassactions",
@@ -46,9 +44,10 @@
       "kind": "directory",
       "url": "https://topclassactions.com/category/lawsuit-settlements/open-lawsuit-settlements/",
       "path_pattern": "/lawsuit-settlements/",
-      "status": "checked",
+      "status": "unavailable",
       "last_checked": "2026-12-29T19:04:30+00:00",
-      "leads_found": 39
+      "leads_found": 39,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "claimmy",
@@ -66,7 +65,7 @@
       "name": "CFPB payments to harmed consumers",
       "kind": "cfpb",
       "url": "https://www.consumerfinance.gov/enforcement/payments-harmed-consumers/payments-by-case/",
-      "last_checked": "2026-12-29T19:04:31+00:00",
+      "last_checked": "2026-12-31T19:00:44+00:00",
       "status": "checked",
       "leads_found": 32
     },
@@ -75,20 +74,19 @@
       "name": "DOJ remission and restitution",
       "kind": "government",
       "url": "https://www.justice.gov/criminal-mlars/remission",
-      "last_checked": "2026-12-23T18:06:28+00:00",
-      "status": "unavailable",
-      "leads_found": 9,
-      "error": "Source robots access unavailable"
+      "last_checked": "2026-12-31T19:00:44+00:00",
+      "status": "checked",
+      "leads_found": 9
     },
     {
       "id": "sec",
       "name": "SEC distributions to harmed investors",
       "kind": "government",
       "url": "https://www.sec.gov/enforcement-litigation/distributions-harmed-investors",
-      "last_checked": "2026-12-29T19:04:31+00:00",
+      "last_checked": "2026-12-31T19:00:44+00:00",
       "status": "checked",
       "leads_found": 161
     }
   ],
-  "updated_at": "2026-12-29T19:04:35+00:00"
+  "updated_at": "2026-12-31T19:00:50+00:00"
 }

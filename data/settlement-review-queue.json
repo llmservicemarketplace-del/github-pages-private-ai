@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:04:35+00:00",
+  "updated_at": "2026-12-31T19:00:50+00:00",
   "leads": [
     {
       "id": "case-a64edc73c157744a",
@@ -552,8 +552,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-30",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-30"
     },
     {
       "id": "case-e852e5a5754ebafb",
@@ -2462,7 +2461,7 @@
     },
     {
       "id": "case-e189fb45ed253824",
-      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 8 days left",
+      "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 today",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
       "source_url": "https://openclassactions.com/settlements/whirlpool-freezers-class-action.php",
@@ -6261,8 +6260,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-29",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-29"
     },
     {
       "id": "case-3a3b61a2d690634b",
@@ -7127,7 +7125,7 @@
     },
     {
       "id": "case-77a4aeeaa1292fb7",
-      "title": "Denny’s New York $440K Unpaid Wages Settlement Unpaid long-workday wages for eligible employees of the Top Line and Reveille Denny’s franchises. Proof / ID Jan 31, 2027 39 days left",
+      "title": "Denny’s New York $440K Unpaid Wages Settlement Unpaid long-workday wages for eligible employees of the Top Line and Reveille Denny’s franchises. Proof / ID Jan 31, 2027 31 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/dennys-new-york-unpaid-wages-settlement.php",
       "source_url": "https://openclassactions.com/settlements/dennys-new-york-unpaid-wages-settlement.php",
@@ -7589,8 +7587,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-30",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-30"
     },
     {
       "id": "case-13fbb30b2276e9fa",
@@ -8176,6 +8173,111 @@
       "official_url": "https://topclassactions.com/lawsuit-settlements/investigations/discord-sex-abuse-lawsuit/",
       "source_url": "https://topclassactions.com/lawsuit-settlements/investigations/discord-sex-abuse-lawsuit/",
       "discovered_from": "topclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-35b752d3354bd7e0",
+      "title": "Avalara (AVLR) $89.5M Merger Stockholder Settlement About $1.04 a share before fees for Avalara stockholders paid $93.50 a share in the October 2022 Vista buyout Proof / ID Mar 15, 2027",
+      "type": "settlement",
+      "official_url": "https://openclassactions.com/settlements/securities/avalara-vista-merger-stockholder-class-action-settlement.php",
+      "source_url": "https://openclassactions.com/settlements/securities/avalara-vista-merger-stockholder-class-action-settlement.php",
+      "discovered_from": "openclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-9ca8c3d9ab04a4ba",
+      "title": "Envision ESOP $12M Settlement: Automatic Payments An automatic share of $12 million for about 1,700 Envision Management Holding ESOP members · needs court approval Automatic —",
+      "type": "settlement",
+      "official_url": "https://openclassactions.com/settlements/erisa/envision-esop-argent-trust-erisa-class-action-settlement.php",
+      "source_url": "https://openclassactions.com/settlements/erisa/envision-esop-argent-trust-erisa-class-action-settlement.php",
+      "discovered_from": "openclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-831547b8d0c20646",
+      "title": "Vestis $39.5M Stock Settlement (VSTS) A pro rata share of $39.5 million for investors who bought Vestis stock from October 2, 2023 through May 1, 2024 · claims not open yet Proof / ID —",
+      "type": "settlement",
+      "official_url": "https://openclassactions.com/settlements/securities/vestis-securities-class-action-settlement.php",
+      "source_url": "https://openclassactions.com/settlements/securities/vestis-securities-class-action-settlement.php",
+      "discovered_from": "openclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-2aad942bafb2cc3c",
+      "title": "Sharecare $8.9M Stock Settlement (SHCR) A pro rata share of $8.9 million for investors who bought Sharecare stock from May 12, 2022 through March 28, 2024 · claims not open yet Proof / ID —",
+      "type": "settlement",
+      "official_url": "https://openclassactions.com/settlements/securities/sharecare-securities-class-action-settlement.php",
+      "source_url": "https://openclassactions.com/settlements/securities/sharecare-securities-class-action-settlement.php",
+      "discovered_from": "openclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-27d4d65e58c001b1",
+      "title": "Cetera $825K Data Breach Settlement Up to $5,000 for documented losses or $75 for lost time, for people sent a notice about the 2025 Cetera breach · claims not open yet Proof / ID —",
+      "type": "settlement",
+      "official_url": "https://openclassactions.com/settlements/data-breaches/cetera-financial-group-data-breach-class-action-settlement.php",
+      "source_url": "https://openclassactions.com/settlements/data-breaches/cetera-financial-group-data-breach-class-action-settlement.php",
+      "discovered_from": "openclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-71006700a270acaa",
+      "title": "TD Bank $9.9M Carillon Tower Escrow Settlement An equal share of $9.9 million for foreign investors who paid $550,000 into the Carillon Tower escrow accounts. No claim form. Automatic —",
+      "type": "settlement",
+      "official_url": "https://openclassactions.com/settlements/consumer-protection/td-bank-carillon-tower-eb5-escrow-class-action-settlement.php",
+      "source_url": "https://openclassactions.com/settlements/consumer-protection/td-bank-carillon-tower-eb5-escrow-class-action-settlement.php",
+      "discovered_from": "openclassactions",
+      "states": [
+        "UNKNOWN"
+      ],
+      "receipt_required": null,
+      "notice_id_required": null,
+      "availability": "needs_review",
+      "review_status": "needs_review"
+    },
+    {
+      "id": "case-7f7f203036e50953",
+      "title": "Nationwide Savings Plan $12.9M Settlement An estimated $90 to $100 each, automatic for current plan members and by claim form for former members · needs court approval Proof / ID —",
+      "type": "settlement",
+      "official_url": "https://openclassactions.com/settlements/erisa/nationwide-savings-plan-guaranteed-fund-erisa-class-action-settlement.php",
+      "source_url": "https://openclassactions.com/settlements/erisa/nationwide-savings-plan-guaranteed-fund-erisa-class-action-settlement.php",
+      "discovered_from": "openclassactions",
       "states": [
         "UNKNOWN"
       ],
