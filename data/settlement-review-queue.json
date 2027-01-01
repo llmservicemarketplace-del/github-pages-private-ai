@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:00:50+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "leads": [
     {
       "id": "case-a64edc73c157744a",
@@ -501,8 +501,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-31",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-31"
     },
     {
       "id": "case-ffa74b371f50c059",
@@ -518,8 +517,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-31",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-31"
     },
     {
       "id": "case-8dabfd7cda114467",
@@ -535,8 +533,7 @@
       "notice_id_required": null,
       "availability": "needs_review",
       "review_status": "needs_review",
-      "deadline_date": "2026-12-31",
-      "verification_error": "Source robots access unavailable"
+      "deadline_date": "2026-12-31"
     },
     {
       "id": "case-c85f1df30bd66760",
@@ -7125,7 +7122,7 @@
     },
     {
       "id": "case-77a4aeeaa1292fb7",
-      "title": "Denny’s New York $440K Unpaid Wages Settlement Unpaid long-workday wages for eligible employees of the Top Line and Reveille Denny’s franchises. Proof / ID Jan 31, 2027 31 days left",
+      "title": "Denny’s New York $440K Unpaid Wages Settlement Unpaid long-workday wages for eligible employees of the Top Line and Reveille Denny’s franchises. Proof / ID Jan 31, 2027 30 days left",
       "type": "settlement",
       "official_url": "https://openclassactions.com/settlements/dennys-new-york-unpaid-wages-settlement.php",
       "source_url": "https://openclassactions.com/settlements/dennys-new-york-unpaid-wages-settlement.php",
